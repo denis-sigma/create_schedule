@@ -19,17 +19,31 @@
 
   var DAY_NAMES = ['Воскресенье', 'Понедельник', 'Вторник', 'Среда', 'Четверг', 'Пятница', 'Суббота'];
   var TYPE_COLORS = {
+    'Лекция': '#3b82f6',
+    'Практика': '#10b981',
+    'Лаборатория': '#f59e0b',
+    'Теория': '#6b7280',
     'Лекционное занятие': '#3b82f6',
     'Практическое занятие': '#10b981',
     'Лабораторное занятие': '#f59e0b',
     'Лабораторная': '#f59e0b',
-    'Лекция': '#3b82f6',
     'Лекция 3': '#3b82f6',
     'Экзамен': '#ef4444',
     'Зачёт': '#a855f7',
     'Консультация': '#6b7280',
     'Изучение теоретического материала': '#6b7280'
   };
+
+  function categorizeType(type, subgroup) {
+    var t = type.toLowerCase();
+    if (/^лекц|^лекция/i.test(t)) return 'Лекция';
+    if (/^практическое занятие|^практика/i.test(t)) return 'Практика';
+    if (/^лабораторное занятие|^лабораторная/i.test(t)) return 'Лаборатория';
+    if (/^изучение теоретического материала/i.test(t)) return 'Теория';
+    if (/[,\s]Л[,\s-]|Л[,\s-]$|^Л[,\s-]/.test(subgroup) && !/[,\s]П[,\s-]|П[,\s-]$|^П[,\s-]/.test(subgroup)) return 'Лекция';
+    if (/[,\s]П[,\s-]|П[,\s-]$|^П[,\s-]/.test(subgroup)) return 'Практика';
+    return type;
+  }
 
   function fmtTime(iso) {
     var d = new Date(iso);
@@ -55,27 +69,34 @@
     return iso.slice(0, 10);
   }
 
-  // Build a map: subject -> type -> [{subgroup, events[]}]
+  // Build a map: subject -> category -> [{subgroup, events[]}]
   function buildSubgroupStructure() {
     var map = {};
     for (var i = 0; i < events.length; i++) {
       var e = events[i];
       if (!map[e.subject]) map[e.subject] = {};
-      if (!map[e.subject][e.type]) map[e.subject][e.type] = {};
-      if (!map[e.subject][e.type][e.subgroup]) map[e.subject][e.type][e.subgroup] = [];
-      map[e.subject][e.type][e.subgroup].push(e);
+      var cat = categorizeType(e.type, e.subgroup);
+      if (!map[e.subject][cat]) map[e.subject][cat] = {};
+      if (!map[e.subject][cat][e.subgroup]) map[e.subject][cat][e.subgroup] = [];
+      map[e.subject][cat][e.subgroup].push(e);
     }
     return map;
   }
 
   var subgroupMap = buildSubgroupStructure();
 
-  function getSubgroupsFor(subject, type) {
-    if (!subgroupMap[subject] || !subgroupMap[subject][type]) return [];
-    return Object.keys(subgroupMap[subject][type]).sort();
+  function getSubgroupsFor(subject, category) {
+    if (!subgroupMap[subject] || !subgroupMap[subject][category]) return [];
+    var set = {};
+    var list = [];
+    var subMap = subgroupMap[subject][category];
+    for (var sg in subMap) {
+      if (!set[sg]) { set[sg] = true; list.push(sg); }
+    }
+    return list.sort();
   }
 
-  function getTypesFor(subject) {
+  function getCategoriesFor(subject) {
     if (!subgroupMap[subject]) return [];
     return Object.keys(subgroupMap[subject]).sort();
   }
@@ -99,12 +120,12 @@
       cb.addEventListener('change', function (subj) {
         return function (e) {
           if (e.target.checked) {
-            // Initialize with default (first) subgroup for each type
-            var types = getTypesFor(subj);
+            // Initialize with default (first) subgroup for each category
+            var cats = getCategoriesFor(subj);
             var init = new Map();
-            for (var t = 0; t < types.length; t++) {
-              var subs = getSubgroupsFor(subj, types[t]);
-              if (subs.length > 0) init.set(types[t], subs[0]);
+            for (var t = 0; t < cats.length; t++) {
+              var subs = getSubgroupsFor(subj, cats[t]);
+              if (subs.length > 0) init.set(cats[t], subs[0]);
             }
             selectedSubjects.set(subj, init);
           } else {
@@ -129,15 +150,15 @@
       if (selectedSubjects.has(s.subject)) {
         var panel = document.createElement('div');
         panel.className = 'subgroup-panel';
-        var types = getTypesFor(s.subject);
-        for (var ti = 0; ti < types.length; ti++) {
-          var type = types[ti];
-          var subs = getSubgroupsFor(s.subject, type);
+        var cats = getCategoriesFor(s.subject);
+        for (var ci = 0; ci < cats.length; ci++) {
+          var cat = cats[ci];
+          var subs = getSubgroupsFor(s.subject, cat);
           var typeSection = document.createElement('div');
           typeSection.className = 'type-section';
           var typeLabel = document.createElement('div');
           typeLabel.className = 'type-label';
-          typeLabel.textContent = type + (subs.length > 1 ? ' (' + subs.length + ' подгруппы)' : '');
+          typeLabel.textContent = cat + (subs.length > 1 ? ' (' + subs.length + ' подгруппы)' : '');
           typeSection.appendChild(typeLabel);
           if (subs.length > 1) {
             for (var si = 0; si < subs.length; si++) {
@@ -146,17 +167,17 @@
               sgLabel.className = 'subgroup-item';
               var radio = document.createElement('input');
               radio.type = 'radio';
-              radio.name = 'sg-' + i + '-' + ti;
+              radio.name = 'sg-' + i + '-' + ci;
               radio.value = sg;
-              radio.checked = (selectedSubjects.get(s.subject).get(type) === sg);
-              radio.addEventListener('change', (function (subj, tp, sgVal) {
+              radio.checked = (selectedSubjects.get(s.subject).get(cat) === sg);
+              radio.addEventListener('change', (function (subj, catVal, sgVal) {
                 return function () {
                   if (selectedSubjects.has(subj)) {
-                    selectedSubjects.get(subj).set(tp, sgVal);
+                    selectedSubjects.get(subj).set(catVal, sgVal);
                   }
                   renderSchedule();
                 };
-              })(s.subject, type, sg));
+              })(s.subject, cat, sg));
               var sgText = document.createElement('span');
               sgText.textContent = sg;
               sgLabel.appendChild(radio);
@@ -187,9 +208,9 @@
   function getSelectedEvents() {
     var result = [];
     var seen = Object.create(null);
-    selectedSubjects.forEach(function (typeMap, subject) {
-      typeMap.forEach(function (subgroup, type) {
-        var evs = subgroupMap[subject] && subgroupMap[subject][type] && subgroupMap[subject][type][subgroup];
+    selectedSubjects.forEach(function (catMap, subject) {
+      catMap.forEach(function (subgroup, category) {
+        var evs = subgroupMap[subject] && subgroupMap[subject][category] && subgroupMap[subject][category][subgroup];
         if (evs) {
           for (var i = 0; i < evs.length; i++) {
             var e = evs[i];
@@ -288,7 +309,7 @@
         var e = dayEvts[j];
         var card = document.createElement('div');
         card.className = 'event';
-        var color = TYPE_COLORS[e.type] || '#6b7280';
+        var color = TYPE_COLORS[categorizeType(e.type, e.subgroup)] || '#6b7280';
         card.style.borderLeftColor = color;
         var time = document.createElement('div');
         time.className = 'event-time';
@@ -326,11 +347,11 @@
     for (var i = 0; i < subjects.length; i++) {
       var subj = subjects[i].subject;
       if (selectedSubjects.has(subj)) continue;
-      var types = getTypesFor(subj);
+      var cats = getCategoriesFor(subj);
       var init = new Map();
-      for (var t = 0; t < types.length; t++) {
-        var subs = getSubgroupsFor(subj, types[t]);
-        if (subs.length > 0) init.set(types[t], subs[0]);
+      for (var t = 0; t < cats.length; t++) {
+        var subs = getSubgroupsFor(subj, cats[t]);
+        if (subs.length > 0) init.set(cats[t], subs[0]);
       }
       selectedSubjects.set(subj, init);
     }

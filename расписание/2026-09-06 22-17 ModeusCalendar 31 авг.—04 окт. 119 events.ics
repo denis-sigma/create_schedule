@@ -1,0 +1,1552 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Custis/Modeus//Schedule Calendar App//RU
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:00f3d951-b5ad-40ec-95e0-354a87ec52fb
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260916T160000
+DTEND;TZID=Asia/Yekaterinburg:20260916T173000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Ларионова Дарья Игоревна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2200f3d951-b5ad-40ec-95e0-354a87ec52fb%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2200f3d951-b5ad-40ec-95e0-354a87ec52fb%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T16:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:04364458-7945-49d5-a4fd-41aef08782dc
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260930T120000
+DTEND;TZID=Asia/Yekaterinburg:20260930T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Гесс Ирина Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2204364458-7945-49d5-a4fd-41aef08782dc%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2204364458-7945-49d5-a4fd-41aef08782dc%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:051cdc05-7651-4d1a-ac3f-3ad28ccbfeee
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260916T174000
+DTEND;TZID=Asia/Yekaterinburg:20260916T191000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Ларионова Дарья Игоревна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22051cdc05-7651-4d1a-ac3f-3ad28ccbfeee%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22051cdc05-7651-4d1a-ac3f-3ad28ccbfeee%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T17:40:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:0542f02d-979d-42ed-bbf1-f0495628a506
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260921T120000
+DTEND;TZID=Asia/Yekaterinburg:20260921T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-12
+LOCATION:https://bbb.urfu.ru/rooms/wqb-9zq-snw-9ju/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%220542f02d-979d-42ed-bbf1-f0495628a506%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%220542f02d-979d-42ed-bbf1-f0495628a506%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:0749ea7f-e6f7-43b4-b33e-1345fe7f993a
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T120000
+DTEND;TZID=Asia/Yekaterinburg:20260914T133000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-08
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%220749ea7f-e6f7-43b4-b33e-1345fe7f993a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%220749ea7f-e6f7-43b4-b33e-1345fe7f993a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:08935f63-c99e-46f0-9244-58f08c321a90
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T160000
+DTEND;TZID=Asia/Yekaterinburg:20260914T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Ланских Анна Владимировна\, Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2208935f63-c99e-46f0-9244-58f08c321a90%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2208935f63-c99e-46f0-9244-58f08c321a90%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:0c52137d-1f8b-4622-bd7b-ee85543f8392
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260930T174000
+DTEND;TZID=Asia/Yekaterinburg:20260930T191000
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Основы эффективного общения / Эффективные коммуникации Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%220c52137d-1f8b-4622-bd7b-ee85543f8392%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%220c52137d-1f8b-4622-bd7b-ee85543f8392%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T17:40:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:0e6c07a6-a2c7-4fe4-823e-9eb53cbeb024
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260923T141500
+DTEND;TZID=Asia/Yekaterinburg:20260923T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-10
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Степанова Анастасия Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%220e6c07a6-a2c7-4fe4-823e-9eb53cbeb024%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%220e6c07a6-a2c7-4fe4-823e-9eb53cbeb024%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:159b2fef-17ad-4396-8436-f3e5d490eb00
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260929T120000
+DTEND;TZID=Asia/Yekaterinburg:20260929T133000
+SUMMARY:Эффективные коммуникации: практики (ИРИТ-РТФ) / Невербальная коммуникация / ПЭК П-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Гордок Павел\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22159b2fef-17ad-4396-8436-f3e5d490eb00%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-29T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22159b2fef-17ad-4396-8436-f3e5d490eb00%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-29T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:ПЭК
+END:VEVENT
+BEGIN:VEVENT
+UID:1a8bde3a-96ca-4f63-b155-a234b9703923
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260922T120000
+DTEND;TZID=Asia/Yekaterinburg:20260922T133000
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Невербальная коммуникация / Эффективные коммуникации П\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%221a8bde3a-96ca-4f63-b155-a234b9703923%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-22T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%221a8bde3a-96ca-4f63-b155-a234b9703923%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-22T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:1d3ada80-3305-4f0f-bda3-4c27b1b2230f
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260921T141500
+DTEND;TZID=Asia/Yekaterinburg:20260921T154500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-09
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%221d3ada80-3305-4f0f-bda3-4c27b1b2230f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%221d3ada80-3305-4f0f-bda3-4c27b1b2230f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:1def8442-37f8-4aea-94bd-985e70401982
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T160000
+DTEND;TZID=Asia/Yekaterinburg:20260928T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-09
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%221def8442-37f8-4aea-94bd-985e70401982%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%221def8442-37f8-4aea-94bd-985e70401982%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:1e98c868-c087-4676-812c-f7b1fd400e04
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260915T141500
+DTEND;TZID=Asia/Yekaterinburg:20260915T154500
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Основы эффективного общения / Эффективные коммуникации П\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%221e98c868-c087-4676-812c-f7b1fd400e04%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-15T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%221e98c868-c087-4676-812c-f7b1fd400e04%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-15T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:21840b2a-a792-4921-92c6-ee7d0cc4bbe0
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260915T120000
+DTEND;TZID=Asia/Yekaterinburg:20260915T133000
+SUMMARY:Эффективные коммуникации: практики (ИРИТ-РТФ) / Основы эффективного общения / ПЭК П-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Гордок Павел\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2221840b2a-a792-4921-92c6-ee7d0cc4bbe0%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-15T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2221840b2a-a792-4921-92c6-ee7d0cc4bbe0%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-15T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:ПЭК
+END:VEVENT
+BEGIN:VEVENT
+UID:21920a9c-2dc3-4b71-a972-3f2d0f2e1eb6
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T101500
+DTEND;TZID=Asia/Yekaterinburg:20260914T114500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2221920a9c-2dc3-4b71-a972-3f2d0f2e1eb6%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2221920a9c-2dc3-4b71-a972-3f2d0f2e1eb6%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:23b4dcd6-0ad9-4b04-95e3-f937ed7f99f7
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260923T174000
+DTEND;TZID=Asia/Yekaterinburg:20260923T191000
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Введение в коммуникации / Эффективные коммуникации Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2223b4dcd6-0ad9-4b04-95e3-f937ed7f99f7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2223b4dcd6-0ad9-4b04-95e3-f937ed7f99f7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T17:40:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:25533577-30d7-49b3-b1c7-c9231dc4b798
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T120000
+DTEND;TZID=Asia/Yekaterinburg:20260914T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-12
+LOCATION:https://bbb.urfu.ru/rooms/wqb-9zq-snw-9ju/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2225533577-30d7-49b3-b1c7-c9231dc4b798%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2225533577-30d7-49b3-b1c7-c9231dc4b798%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:25cd1647-89f6-4736-97de-679141901c27
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260923T120000
+DTEND;TZID=Asia/Yekaterinburg:20260923T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-09
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Степанова Анастасия Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2225cd1647-89f6-4736-97de-679141901c27%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2225cd1647-89f6-4736-97de-679141901c27%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:26de96c3-4c5a-4b52-a80c-dc1900c29f17
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260915T141500
+DTEND;TZID=Asia/Yekaterinburg:20260915T154500
+SUMMARY:Эффективные коммуникации: практики (ИРИТ-РТФ) / Основы эффективного общения / ПЭК П-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Гордок Павел\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2226de96c3-4c5a-4b52-a80c-dc1900c29f17%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-15T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2226de96c3-4c5a-4b52-a80c-dc1900c29f17%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-15T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:ПЭК
+END:VEVENT
+BEGIN:VEVENT
+UID:2af3f400-ae28-4ffb-b8fa-dd9a10a0efd3
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T160000
+DTEND;TZID=Asia/Yekaterinburg:20260914T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%222af3f400-ae28-4ffb-b8fa-dd9a10a0efd3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%222af3f400-ae28-4ffb-b8fa-dd9a10a0efd3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:2b6f41b7-83b0-4841-8ea3-9b28fa5432ea
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260916T120000
+DTEND;TZID=Asia/Yekaterinburg:20260916T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-09
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Степанова Анастасия Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%222b6f41b7-83b0-4841-8ea3-9b28fa5432ea%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%222b6f41b7-83b0-4841-8ea3-9b28fa5432ea%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:2e07c903-b0b7-420a-bb22-04e85da8911b
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260916T065000
+DTEND;TZID=Asia/Yekaterinburg:20260916T082000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Замощанская Анна Николаевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%222e07c903-b0b7-420a-bb22-04e85da8911b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T06:50:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%222e07c903-b0b7-420a-bb22-04e85da8911b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T06:50:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:2fe21973-8611-4109-a85f-4c61c2f33c49
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T160000
+DTEND;TZID=Asia/Yekaterinburg:20260914T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-09
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%222fe21973-8611-4109-a85f-4c61c2f33c49%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%222fe21973-8611-4109-a85f-4c61c2f33c49%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:316d183b-870c-4222-a730-4802679d5ea2
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T101500
+DTEND;TZID=Asia/Yekaterinburg:20260928T114500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 3 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-07
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22316d183b-870c-4222-a730-4802679d5ea2%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22316d183b-870c-4222-a730-4802679d5ea2%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:322dc193-6cf7-4887-9a7c-09d48e84f49e
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T160000
+DTEND;TZID=Asia/Yekaterinburg:20260928T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-07
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22322dc193-6cf7-4887-9a7c-09d48e84f49e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22322dc193-6cf7-4887-9a7c-09d48e84f49e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:33c510d7-181d-4f22-a348-69113041fcbb
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T101500
+DTEND;TZID=Asia/Yekaterinburg:20260914T114500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2233c510d7-181d-4f22-a348-69113041fcbb%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2233c510d7-181d-4f22-a348-69113041fcbb%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:36ee808d-8be1-4998-a8bd-a41ef8510b4b
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260930T101500
+DTEND;TZID=Asia/Yekaterinburg:20260930T114500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Гесс Ирина Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2236ee808d-8be1-4998-a8bd-a41ef8510b4b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2236ee808d-8be1-4998-a8bd-a41ef8510b4b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:393433ff-106a-4874-a037-ea432b42f214
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260917T120000
+DTEND;TZID=Asia/Yekaterinburg:20260917T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-15
+LOCATION:https://bbb.urfu.ru/rooms/rga-89g-qz1-n7w/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22393433ff-106a-4874-a037-ea432b42f214%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-17T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22393433ff-106a-4874-a037-ea432b42f214%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-17T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:3ac097a5-61b9-4b28-b3c1-1b5d2d7292e7
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T141500
+DTEND;TZID=Asia/Yekaterinburg:20260914T154500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Потапов Олег Анатольевич\, Ланских Анна Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%223ac097a5-61b9-4b28-b3c1-1b5d2d7292e7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%223ac097a5-61b9-4b28-b3c1-1b5d2d7292e7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:3e4038bc-0ce2-4653-8aaf-51845b13cdc5
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260930T160000
+DTEND;TZID=Asia/Yekaterinburg:20260930T173000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Ларионова Дарья Игоревна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%223e4038bc-0ce2-4653-8aaf-51845b13cdc5%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%223e4038bc-0ce2-4653-8aaf-51845b13cdc5%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T16:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:3ffa8f54-d9cd-42ac-9211-63ca7f7b9b32
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T160000
+DTEND;TZID=Asia/Yekaterinburg:20260928T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%223ffa8f54-d9cd-42ac-9211-63ca7f7b9b32%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%223ffa8f54-d9cd-42ac-9211-63ca7f7b9b32%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:40ff3e4a-7209-4644-814f-573871fe746e
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T120000
+DTEND;TZID=Asia/Yekaterinburg:20260914T133000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2240ff3e4a-7209-4644-814f-573871fe746e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2240ff3e4a-7209-4644-814f-573871fe746e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:43958311-7bbe-4bad-ab46-3b724ec6392e
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T101500
+DTEND;TZID=Asia/Yekaterinburg:20260928T114500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 3 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2243958311-7bbe-4bad-ab46-3b724ec6392e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2243958311-7bbe-4bad-ab46-3b724ec6392e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:4486930e-8007-4c50-b28e-9d18d8cfa310
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260917T141500
+DTEND;TZID=Asia/Yekaterinburg:20260917T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-16
+LOCATION:https://bbb.urfu.ru/rooms/piy-ygx-svu-m4s/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%224486930e-8007-4c50-b28e-9d18d8cfa310%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-17T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%224486930e-8007-4c50-b28e-9d18d8cfa310%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-17T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:45df94e1-74ab-4be8-b621-1247e7f2fa51
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T160000
+DTEND;TZID=Asia/Yekaterinburg:20260914T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2245df94e1-74ab-4be8-b621-1247e7f2fa51%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2245df94e1-74ab-4be8-b621-1247e7f2fa51%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:49c415bd-787d-4bf2-b399-19e6c2b56ea4
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T101500
+DTEND;TZID=Asia/Yekaterinburg:20260928T114500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-11
+LOCATION:https://bbb.urfu.ru/rooms/mdg-aol-phu-jfm/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2249c415bd-787d-4bf2-b399-19e6c2b56ea4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2249c415bd-787d-4bf2-b399-19e6c2b56ea4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:4abf5aca-5d40-495a-8e2c-d09f5b890829
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260923T141500
+DTEND;TZID=Asia/Yekaterinburg:20260923T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Ларионова Дарья Игоревна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%224abf5aca-5d40-495a-8e2c-d09f5b890829%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%224abf5aca-5d40-495a-8e2c-d09f5b890829%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:5088add6-63fd-4bbe-bdf4-9db4b7000a3f
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T160000
+DTEND;TZID=Asia/Yekaterinburg:20260928T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%225088add6-63fd-4bbe-bdf4-9db4b7000a3f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%225088add6-63fd-4bbe-bdf4-9db4b7000a3f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:5389fc30-a0cf-43df-b5d8-a9c482aeb5e1
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T160000
+DTEND;TZID=Asia/Yekaterinburg:20260914T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-07
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Потапов Олег Анатольевич\, Ланских Анна Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%225389fc30-a0cf-43df-b5d8-a9c482aeb5e1%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%225389fc30-a0cf-43df-b5d8-a9c482aeb5e1%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:5febf5cc-fae5-44f2-b547-ee0bc8d1d465
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T160000
+DTEND;TZID=Asia/Yekaterinburg:20260914T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%225febf5cc-fae5-44f2-b547-ee0bc8d1d465%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%225febf5cc-fae5-44f2-b547-ee0bc8d1d465%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:65d371c0-3a7f-4642-837c-df6c3ff0f49d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260930T174000
+DTEND;TZID=Asia/Yekaterinburg:20260930T191000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Ларионова Дарья Игоревна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2265d371c0-3a7f-4642-837c-df6c3ff0f49d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2265d371c0-3a7f-4642-837c-df6c3ff0f49d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T17:40:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:670d5125-baa7-4f7b-9758-6a48a3e4ff9a
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260930T141500
+DTEND;TZID=Asia/Yekaterinburg:20260930T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Ларионова Дарья Игоревна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22670d5125-baa7-4f7b-9758-6a48a3e4ff9a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22670d5125-baa7-4f7b-9758-6a48a3e4ff9a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:67961b28-e3b1-41f6-bc96-d13609deef5c
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260923T141500
+DTEND;TZID=Asia/Yekaterinburg:20260923T154500
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Невербальная коммуникация / Эффективные коммуникации П\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2267961b28-e3b1-41f6-bc96-d13609deef5c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2267961b28-e3b1-41f6-bc96-d13609deef5c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:69028793-6649-49d0-805e-4511ce0e27b9
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T120000
+DTEND;TZID=Asia/Yekaterinburg:20260928T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-12
+LOCATION:https://bbb.urfu.ru/rooms/wqb-9zq-snw-9ju/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2269028793-6649-49d0-805e-4511ce0e27b9%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2269028793-6649-49d0-805e-4511ce0e27b9%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:6a721d26-9d1a-4485-b230-dcd82476cbd1
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20261001T141500
+DTEND;TZID=Asia/Yekaterinburg:20261001T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-16
+LOCATION:https://bbb.urfu.ru/rooms/piy-ygx-svu-m4s/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%226a721d26-9d1a-4485-b230-dcd82476cbd1%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%226a721d26-9d1a-4485-b230-dcd82476cbd1%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:6b9352a7-aa70-42fc-bad0-5fa37d5edc5c
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260929T160000
+DTEND;TZID=Asia/Yekaterinburg:20260929T173000
+SUMMARY:Эффективные коммуникации: практики (ИРИТ-РТФ) / Основы эффективного общения / ПЭК Л\, АТ-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Гордок Павел\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%226b9352a7-aa70-42fc-bad0-5fa37d5edc5c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-29T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%226b9352a7-aa70-42fc-bad0-5fa37d5edc5c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-29T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:ПЭК
+END:VEVENT
+BEGIN:VEVENT
+UID:6ceb4827-de8a-4bca-be76-478a0288989f
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260921T141500
+DTEND;TZID=Asia/Yekaterinburg:20260921T154500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Потапов Олег Анатольевич\, Ланских Анна Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%226ceb4827-de8a-4bca-be76-478a0288989f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%226ceb4827-de8a-4bca-be76-478a0288989f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:6dd69b61-c649-4e8e-b577-ad22d2db8af7
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T160000
+DTEND;TZID=Asia/Yekaterinburg:20260928T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%226dd69b61-c649-4e8e-b577-ad22d2db8af7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%226dd69b61-c649-4e8e-b577-ad22d2db8af7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:70b865b5-2263-48b4-b829-23db4f076166
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T141500
+DTEND;TZID=Asia/Yekaterinburg:20260928T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-13
+LOCATION:https://bbb.urfu.ru/rooms/ojw-sw1-ezy-fdq/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2270b865b5-2263-48b4-b829-23db4f076166%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2270b865b5-2263-48b4-b829-23db4f076166%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:7327e9ed-3963-42e5-9c6f-7a5910734f11
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260930T120000
+DTEND;TZID=Asia/Yekaterinburg:20260930T133000
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Невербальная коммуникация / Эффективные коммуникации П\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%227327e9ed-3963-42e5-9c6f-7a5910734f11%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%227327e9ed-3963-42e5-9c6f-7a5910734f11%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:743ebc4b-bf77-4312-8f4f-74cb8e4d54ed
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260921T101500
+DTEND;TZID=Asia/Yekaterinburg:20260921T114500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-11
+LOCATION:https://bbb.urfu.ru/rooms/mdg-aol-phu-jfm/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22743ebc4b-bf77-4312-8f4f-74cb8e4d54ed%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22743ebc4b-bf77-4312-8f4f-74cb8e4d54ed%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:75f75f74-cc0c-43c6-b573-22fa82b7aceb
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260929T120000
+DTEND;TZID=Asia/Yekaterinburg:20260929T133000
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Невербальная коммуникация / Эффективные коммуникации П\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2275f75f74-cc0c-43c6-b573-22fa82b7aceb%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-29T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2275f75f74-cc0c-43c6-b573-22fa82b7aceb%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-29T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:7b33b789-64bd-456f-b793-47685c03b610
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260916T120000
+DTEND;TZID=Asia/Yekaterinburg:20260916T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Гесс Ирина Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%227b33b789-64bd-456f-b793-47685c03b610%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%227b33b789-64bd-456f-b793-47685c03b610%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:7c620803-f875-4983-bd02-2735288bbd9a
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T160000
+DTEND;TZID=Asia/Yekaterinburg:20260928T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%227c620803-f875-4983-bd02-2735288bbd9a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%227c620803-f875-4983-bd02-2735288bbd9a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce07051-fd53-46c7-9c98-100a361d6256
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260922T141500
+DTEND;TZID=Asia/Yekaterinburg:20260922T154500
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Невербальная коммуникация / Эффективные коммуникации П\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%227ce07051-fd53-46c7-9c98-100a361d6256%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-22T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%227ce07051-fd53-46c7-9c98-100a361d6256%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-22T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:7d739bc1-b724-4ba0-b39f-b33739356d0a
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260921T101500
+DTEND;TZID=Asia/Yekaterinburg:20260921T114500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-07
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%227d739bc1-b724-4ba0-b39f-b33739356d0a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%227d739bc1-b724-4ba0-b39f-b33739356d0a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:80aef4ae-6e67-47ca-a7d0-6b5c71c2ea72
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260917T141500
+DTEND;TZID=Asia/Yekaterinburg:20260917T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-08
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Смирнова Софья Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2280aef4ae-6e67-47ca-a7d0-6b5c71c2ea72%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-17T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2280aef4ae-6e67-47ca-a7d0-6b5c71c2ea72%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-17T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:86e29557-5554-4e73-b0be-4e238e9a5abd
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260916T141500
+DTEND;TZID=Asia/Yekaterinburg:20260916T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-10
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Степанова Анастасия Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2286e29557-5554-4e73-b0be-4e238e9a5abd%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2286e29557-5554-4e73-b0be-4e238e9a5abd%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:88ce1242-81b2-4f56-9540-bfb05ebc7eb4
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260923T174000
+DTEND;TZID=Asia/Yekaterinburg:20260923T191000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Ларионова Дарья Игоревна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2288ce1242-81b2-4f56-9540-bfb05ebc7eb4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2288ce1242-81b2-4f56-9540-bfb05ebc7eb4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T17:40:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:8aab1167-a1c0-48ed-8481-651402f4ea0b
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260924T141500
+DTEND;TZID=Asia/Yekaterinburg:20260924T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-16
+LOCATION:https://bbb.urfu.ru/rooms/piy-ygx-svu-m4s/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%228aab1167-a1c0-48ed-8481-651402f4ea0b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-24T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%228aab1167-a1c0-48ed-8481-651402f4ea0b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-24T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:8c847766-32a6-4f53-91ab-362aa3ebdef3
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T120000
+DTEND;TZID=Asia/Yekaterinburg:20260928T133000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 3 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-08
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%228c847766-32a6-4f53-91ab-362aa3ebdef3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%228c847766-32a6-4f53-91ab-362aa3ebdef3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:8ecb3c6f-cc0f-418f-b3e3-b018839bb848
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20261001T101500
+DTEND;TZID=Asia/Yekaterinburg:20261001T114500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Смирнова Софья Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%228ecb3c6f-cc0f-418f-b3e3-b018839bb848%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%228ecb3c6f-cc0f-418f-b3e3-b018839bb848%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:91514108-d80d-4b84-9174-ea10c4db5c5b
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20261001T120000
+DTEND;TZID=Asia/Yekaterinburg:20261001T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-07
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Смирнова Софья Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2291514108-d80d-4b84-9174-ea10c4db5c5b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2291514108-d80d-4b84-9174-ea10c4db5c5b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:92cb4e98-0c8d-407a-acc4-6069982998a7
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T141500
+DTEND;TZID=Asia/Yekaterinburg:20260914T154500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2292cb4e98-0c8d-407a-acc4-6069982998a7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2292cb4e98-0c8d-407a-acc4-6069982998a7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:93581dc0-81a9-42c6-866a-73495d3cefce
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260921T120000
+DTEND;TZID=Asia/Yekaterinburg:20260921T133000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2293581dc0-81a9-42c6-866a-73495d3cefce%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2293581dc0-81a9-42c6-866a-73495d3cefce%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:991ba425-86ad-4e65-9dd9-2fa8cdbe1ad8
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260921T141500
+DTEND;TZID=Asia/Yekaterinburg:20260921T154500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22991ba425-86ad-4e65-9dd9-2fa8cdbe1ad8%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22991ba425-86ad-4e65-9dd9-2fa8cdbe1ad8%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:9994aeb8-dc61-47e5-b6ed-e989fdca03cc
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260924T120000
+DTEND;TZID=Asia/Yekaterinburg:20260924T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-15
+LOCATION:https://bbb.urfu.ru/rooms/rga-89g-qz1-n7w/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%229994aeb8-dc61-47e5-b6ed-e989fdca03cc%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-24T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%229994aeb8-dc61-47e5-b6ed-e989fdca03cc%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-24T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:9f629cba-3aa9-43ab-9d1d-50381716af60
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260930T141500
+DTEND;TZID=Asia/Yekaterinburg:20260930T154500
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Невербальная коммуникация / Эффективные коммуникации П\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%229f629cba-3aa9-43ab-9d1d-50381716af60%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%229f629cba-3aa9-43ab-9d1d-50381716af60%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:a32d8179-7dc8-4713-8786-1e6d12ab86f2
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260929T141500
+DTEND;TZID=Asia/Yekaterinburg:20260929T154500
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Невербальная коммуникация / Эффективные коммуникации П\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22a32d8179-7dc8-4713-8786-1e6d12ab86f2%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-29T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22a32d8179-7dc8-4713-8786-1e6d12ab86f2%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-29T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:a42cb45c-975b-45b9-b20f-22e1ce71b165
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260924T101500
+DTEND;TZID=Asia/Yekaterinburg:20260924T114500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-14
+LOCATION:https://bbb.urfu.ru/rooms/hfo-lgo-qct-2cx/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22a42cb45c-975b-45b9-b20f-22e1ce71b165%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-24T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22a42cb45c-975b-45b9-b20f-22e1ce71b165%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-24T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:a58abcf2-b2d8-4a39-9a37-2cc40e988eac
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T141500
+DTEND;TZID=Asia/Yekaterinburg:20260928T154500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 3 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22a58abcf2-b2d8-4a39-9a37-2cc40e988eac%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22a58abcf2-b2d8-4a39-9a37-2cc40e988eac%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ac5b33-38e9-4336-9710-6cd3052d8c11
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260916T101500
+DTEND;TZID=Asia/Yekaterinburg:20260916T114500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Гесс Ирина Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22a5ac5b33-38e9-4336-9710-6cd3052d8c11%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22a5ac5b33-38e9-4336-9710-6cd3052d8c11%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:a7d5fbf7-4792-4689-b67d-85ee7ca765c5
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260921T101500
+DTEND;TZID=Asia/Yekaterinburg:20260921T114500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22a7d5fbf7-4792-4689-b67d-85ee7ca765c5%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22a7d5fbf7-4792-4689-b67d-85ee7ca765c5%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:aac00db3-0796-4d0c-9e23-dbdbe472d78f
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260915T120000
+DTEND;TZID=Asia/Yekaterinburg:20260915T133000
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Основы эффективного общения / Эффективные коммуникации П\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22aac00db3-0796-4d0c-9e23-dbdbe472d78f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-15T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22aac00db3-0796-4d0c-9e23-dbdbe472d78f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-15T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:add6251d-7efe-4505-b061-23853e090f1c
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T160000
+DTEND;TZID=Asia/Yekaterinburg:20260928T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22add6251d-7efe-4505-b061-23853e090f1c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22add6251d-7efe-4505-b061-23853e090f1c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:ae6e45d0-0f5b-4e04-9886-666f9b241d67
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20261001T141500
+DTEND;TZID=Asia/Yekaterinburg:20261001T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-08
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Смирнова Софья Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22ae6e45d0-0f5b-4e04-9886-666f9b241d67%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22ae6e45d0-0f5b-4e04-9886-666f9b241d67%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:b49b1fb3-407b-4816-9c2f-85dee9ad2710
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T160000
+DTEND;TZID=Asia/Yekaterinburg:20260928T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-08
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22b49b1fb3-407b-4816-9c2f-85dee9ad2710%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22b49b1fb3-407b-4816-9c2f-85dee9ad2710%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:b6f1b3ad-1261-46bf-ae7a-7e2b657b5ca5
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260924T141500
+DTEND;TZID=Asia/Yekaterinburg:20260924T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-08
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Смирнова Софья Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22b6f1b3ad-1261-46bf-ae7a-7e2b657b5ca5%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-24T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22b6f1b3ad-1261-46bf-ae7a-7e2b657b5ca5%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-24T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:b95745e3-3845-4caf-9b8c-5a91fce0bd0f
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260916T141500
+DTEND;TZID=Asia/Yekaterinburg:20260916T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Ларионова Дарья Игоревна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22b95745e3-3845-4caf-9b8c-5a91fce0bd0f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22b95745e3-3845-4caf-9b8c-5a91fce0bd0f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:b9bdd370-355f-4adc-bca0-d7191a6d899c
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260930T120000
+DTEND;TZID=Asia/Yekaterinburg:20260930T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-09
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Степанова Анастасия Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22b9bdd370-355f-4adc-bca0-d7191a6d899c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22b9bdd370-355f-4adc-bca0-d7191a6d899c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:bacd911a-cd8d-4c3d-b352-b90d6341b02f
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T141500
+DTEND;TZID=Asia/Yekaterinburg:20260914T154500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-09
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Ланских Анна Владимировна\, Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22bacd911a-cd8d-4c3d-b352-b90d6341b02f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22bacd911a-cd8d-4c3d-b352-b90d6341b02f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:bf03df0d-c79c-4c80-85e1-edb4a7d0a50a
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260922T120000
+DTEND;TZID=Asia/Yekaterinburg:20260922T133000
+SUMMARY:Эффективные коммуникации: практики (ИРИТ-РТФ) / Невербальная коммуникация / ПЭК П-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Гордок Павел\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22bf03df0d-c79c-4c80-85e1-edb4a7d0a50a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-22T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22bf03df0d-c79c-4c80-85e1-edb4a7d0a50a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-22T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:ПЭК
+END:VEVENT
+BEGIN:VEVENT
+UID:c134b9dd-c6e1-4c6f-bf34-773b3980b895
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260922T141500
+DTEND;TZID=Asia/Yekaterinburg:20260922T154500
+SUMMARY:Эффективные коммуникации: практики (ИРИТ-РТФ) / Невербальная коммуникация / ПЭК П-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Гордок Павел\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22c134b9dd-c6e1-4c6f-bf34-773b3980b895%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-22T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22c134b9dd-c6e1-4c6f-bf34-773b3980b895%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-22T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:ПЭК
+END:VEVENT
+BEGIN:VEVENT
+UID:c51c4d33-7851-4273-98a2-8e027e8d4f3f
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T141500
+DTEND;TZID=Asia/Yekaterinburg:20260914T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-13
+LOCATION:https://bbb.urfu.ru/rooms/ojw-sw1-ezy-fdq/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22c51c4d33-7851-4273-98a2-8e027e8d4f3f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22c51c4d33-7851-4273-98a2-8e027e8d4f3f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:c625b391-1692-4023-8a4f-a44e208575a3
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260915T160000
+DTEND;TZID=Asia/Yekaterinburg:20260915T173000
+SUMMARY:Эффективные коммуникации: практики (ИРИТ-РТФ) / Введение в коммуникации / ПЭК Л\, АТ-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Гордок Павел\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22c625b391-1692-4023-8a4f-a44e208575a3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-15T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22c625b391-1692-4023-8a4f-a44e208575a3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-15T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:ПЭК
+END:VEVENT
+BEGIN:VEVENT
+UID:c7bffb2f-4ceb-46ee-a7d4-9237b7d08a98
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T101500
+DTEND;TZID=Asia/Yekaterinburg:20260914T114500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-07
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Ланских Анна Владимировна\, Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22c7bffb2f-4ceb-46ee-a7d4-9237b7d08a98%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22c7bffb2f-4ceb-46ee-a7d4-9237b7d08a98%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:c91f5176-860c-4c03-868b-380ba7a3e2b8
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260930T065000
+DTEND;TZID=Asia/Yekaterinburg:20260930T082000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Дизайн-мышление / Эффективные коммуникации Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Замощанская Анна Николаевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22c91f5176-860c-4c03-868b-380ba7a3e2b8%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T06:50:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22c91f5176-860c-4c03-868b-380ba7a3e2b8%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T06:50:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:cac5733b-d96c-4bec-ba41-54391e3f5375
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20261001T101500
+DTEND;TZID=Asia/Yekaterinburg:20261001T114500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-14
+LOCATION:https://bbb.urfu.ru/rooms/hfo-lgo-qct-2cx/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22cac5733b-d96c-4bec-ba41-54391e3f5375%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22cac5733b-d96c-4bec-ba41-54391e3f5375%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:cbf32753-47f4-4965-ad87-3d4bc18e536d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260923T120000
+DTEND;TZID=Asia/Yekaterinburg:20260923T133000
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Невербальная коммуникация / Эффективные коммуникации П\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22cbf32753-47f4-4965-ad87-3d4bc18e536d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22cbf32753-47f4-4965-ad87-3d4bc18e536d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:ce59ca16-1d6d-4e6a-9001-b55ced603594
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260923T160000
+DTEND;TZID=Asia/Yekaterinburg:20260923T173000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Ларионова Дарья Игоревна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22ce59ca16-1d6d-4e6a-9001-b55ced603594%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22ce59ca16-1d6d-4e6a-9001-b55ced603594%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T16:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:cecf0c03-e692-4835-a1dd-15e903da457e
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T160000
+DTEND;TZID=Asia/Yekaterinburg:20260914T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22cecf0c03-e692-4835-a1dd-15e903da457e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22cecf0c03-e692-4835-a1dd-15e903da457e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:cf866636-06fd-4720-8072-a12a29190159
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260917T101500
+DTEND;TZID=Asia/Yekaterinburg:20260917T114500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-14
+LOCATION:https://bbb.urfu.ru/rooms/hfo-lgo-qct-2cx/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22cf866636-06fd-4720-8072-a12a29190159%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-17T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22cf866636-06fd-4720-8072-a12a29190159%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-17T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:d18aa573-6c2a-4faa-83c0-8fa185b2684f
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260924T101500
+DTEND;TZID=Asia/Yekaterinburg:20260924T114500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Смирнова Софья Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22d18aa573-6c2a-4faa-83c0-8fa185b2684f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-24T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22d18aa573-6c2a-4faa-83c0-8fa185b2684f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-24T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:d19a42b4-73af-4ac0-8037-3d792a9102dc
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260917T101500
+DTEND;TZID=Asia/Yekaterinburg:20260917T114500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Смирнова Софья Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22d19a42b4-73af-4ac0-8037-3d792a9102dc%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-17T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22d19a42b4-73af-4ac0-8037-3d792a9102dc%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-17T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:d201969f-c6f9-4cc4-9a09-96a4b7a18f7c
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260921T101500
+DTEND;TZID=Asia/Yekaterinburg:20260921T114500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22d201969f-c6f9-4cc4-9a09-96a4b7a18f7c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22d201969f-c6f9-4cc4-9a09-96a4b7a18f7c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:d29bd006-7f8c-4194-a840-de866dffcd29
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T160000
+DTEND;TZID=Asia/Yekaterinburg:20260914T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-08
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22d29bd006-7f8c-4194-a840-de866dffcd29%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22d29bd006-7f8c-4194-a840-de866dffcd29%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:d60c5626-cfb1-4864-ac0e-1daea5a2a098
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T160000
+DTEND;TZID=Asia/Yekaterinburg:20260914T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22d60c5626-cfb1-4864-ac0e-1daea5a2a098%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22d60c5626-cfb1-4864-ac0e-1daea5a2a098%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:d6a7e5ec-40f1-4a9e-bf0b-1274889c5881
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260921T120000
+DTEND;TZID=Asia/Yekaterinburg:20260921T133000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22d6a7e5ec-40f1-4a9e-bf0b-1274889c5881%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22d6a7e5ec-40f1-4a9e-bf0b-1274889c5881%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:d80dc841-fb27-4745-8006-f124d368ae56
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260921T141500
+DTEND;TZID=Asia/Yekaterinburg:20260921T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-13
+LOCATION:https://bbb.urfu.ru/rooms/ojw-sw1-ezy-fdq/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22d80dc841-fb27-4745-8006-f124d368ae56%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22d80dc841-fb27-4745-8006-f124d368ae56%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:da88032d-25be-4228-84f6-652baf86d982
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T141500
+DTEND;TZID=Asia/Yekaterinburg:20260928T154500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 3 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22da88032d-25be-4228-84f6-652baf86d982%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22da88032d-25be-4228-84f6-652baf86d982%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:dddf4e4d-d0ef-4694-9e8d-7c5e88cb83c6
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260917T120000
+DTEND;TZID=Asia/Yekaterinburg:20260917T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-07
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Смирнова Софья Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22dddf4e4d-d0ef-4694-9e8d-7c5e88cb83c6%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-17T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22dddf4e4d-d0ef-4694-9e8d-7c5e88cb83c6%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-17T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:df2292ea-b87d-4799-8800-18aebfe59f1d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260930T141500
+DTEND;TZID=Asia/Yekaterinburg:20260930T154500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-10
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Степанова Анастасия Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22df2292ea-b87d-4799-8800-18aebfe59f1d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22df2292ea-b87d-4799-8800-18aebfe59f1d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-30T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:e1d16a02-bd6a-4f1a-acef-cd6403226132
+SEQUENCE:2
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20261001T191500
+DTEND;TZID=Asia/Yekaterinburg:20261001T204500
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Невербальная коммуникация / Эффективные коммуникации П\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e1d16a02-bd6a-4f1a-acef-cd6403226132%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e1d16a02-bd6a-4f1a-acef-cd6403226132%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T19:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:e3e0ef46-b64d-4dda-a127-53644e712d50
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260921T120000
+DTEND;TZID=Asia/Yekaterinburg:20260921T133000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-08
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e3e0ef46-b64d-4dda-a127-53644e712d50%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e3e0ef46-b64d-4dda-a127-53644e712d50%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-21T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:e51fa642-ff18-4d31-8d25-d1b8932e6a62
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260929T141500
+DTEND;TZID=Asia/Yekaterinburg:20260929T154500
+SUMMARY:Эффективные коммуникации: практики (ИРИТ-РТФ) / Невербальная коммуникация / ПЭК П-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Гордок Павел\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e51fa642-ff18-4d31-8d25-d1b8932e6a62%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-29T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e51fa642-ff18-4d31-8d25-d1b8932e6a62%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-29T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:ПЭК
+END:VEVENT
+BEGIN:VEVENT
+UID:e5981ad2-c218-4264-9ab9-0f21f358bc1d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260916T141500
+DTEND;TZID=Asia/Yekaterinburg:20260916T154500
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Основы эффективного общения / Эффективные коммуникации П\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e5981ad2-c218-4264-9ab9-0f21f358bc1d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e5981ad2-c218-4264-9ab9-0f21f358bc1d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:e7cfeb41-1914-4b19-ac02-8d849b2bb9e9
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T120000
+DTEND;TZID=Asia/Yekaterinburg:20260928T133000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 3 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Глазунов Андрей Анатольевич\, Султанов Данис Марсович\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e7cfeb41-1914-4b19-ac02-8d849b2bb9e9%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e7cfeb41-1914-4b19-ac02-8d849b2bb9e9%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:ec42822a-62db-4dbf-a6f8-7c59e3cf1451
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20261001T120000
+DTEND;TZID=Asia/Yekaterinburg:20261001T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-15
+LOCATION:https://bbb.urfu.ru/rooms/rga-89g-qz1-n7w/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22ec42822a-62db-4dbf-a6f8-7c59e3cf1451%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22ec42822a-62db-4dbf-a6f8-7c59e3cf1451%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:eec1c326-a3c2-44d6-b754-7950192034af
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T120000
+DTEND;TZID=Asia/Yekaterinburg:20260914T133000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 1 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22eec1c326-a3c2-44d6-b754-7950192034af%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22eec1c326-a3c2-44d6-b754-7950192034af%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:ef47c6be-5d87-4c97-a1f8-b021d819d1b1
+SEQUENCE:2
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20261001T174000
+DTEND;TZID=Asia/Yekaterinburg:20261001T191000
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Основы эффективного общения / Эффективные коммуникации П\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22ef47c6be-5d87-4c97-a1f8-b021d819d1b1%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22ef47c6be-5d87-4c97-a1f8-b021d819d1b1%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-10-01T17:40:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:f02e5608-9ec7-440b-9ce4-6fd2baeb226d
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260914T101500
+DTEND;TZID=Asia/Yekaterinburg:20260914T114500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Soft skills / Эффективные коммуникации П\, ПА-11
+LOCATION:https://bbb.urfu.ru/rooms/mdg-aol-phu-jfm/join
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Охотников Олег Валентинович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22f02e5608-9ec7-440b-9ce4-6fd2baeb226d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22f02e5608-9ec7-440b-9ce4-6fd2baeb226d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-14T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:f2c71663-14a4-46d6-9606-a875bf23a5b5
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260923T120000
+DTEND;TZID=Asia/Yekaterinburg:20260923T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Гесс Ирина Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22f2c71663-14a4-46d6-9606-a875bf23a5b5%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22f2c71663-14a4-46d6-9606-a875bf23a5b5%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:f4de3cf3-a319-4989-939c-19a951077fb4
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T160000
+DTEND;TZID=Asia/Yekaterinburg:20260928T173000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Лекция 2 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие / Проблемная лекция\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22f4de3cf3-a319-4989-939c-19a951077fb4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22f4de3cf3-a319-4989-939c-19a951077fb4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T16:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:f6f42cc8-0d2f-4336-a282-3a97535488fb
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T120000
+DTEND;TZID=Asia/Yekaterinburg:20260928T133000
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 3 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22f6f42cc8-0d2f-4336-a282-3a97535488fb%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22f6f42cc8-0d2f-4336-a282-3a97535488fb%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:f75dab48-f8c3-4c6c-8576-dcb0ec9daf50
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260916T120000
+DTEND;TZID=Asia/Yekaterinburg:20260916T133000
+SUMMARY:Академическое чтение (ИРИТ-РТФ) / Основы эффективного общения / Эффективные коммуникации П\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22f75dab48-f8c3-4c6c-8576-dcb0ec9daf50%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22f75dab48-f8c3-4c6c-8576-dcb0ec9daf50%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-16T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:f8139b3e-885e-4f09-b555-c284fedd6d80
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T101500
+DTEND;TZID=Asia/Yekaterinburg:20260928T114500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 3 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22f8139b3e-885e-4f09-b555-c284fedd6d80%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22f8139b3e-885e-4f09-b555-c284fedd6d80%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:fd04c721-3950-43dc-af84-8e987aab1346
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260928T141500
+DTEND;TZID=Asia/Yekaterinburg:20260928T154500
+SUMMARY:Эффективные коммуникации (традиционная форма) (ИРИТ-РТФ) / Практическое занятие 3 по блоку \"Психологические основы коммуникации\" / Эффективные коммуникации Л\, П\, ПА-09
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие / Тренинг\n\nРоль не определена: Султанов Данис Марсович\, Глазунов Андрей Анатольевич\, Ланских Анна Владимировна\, Потапов Олег Анатольевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22fd04c721-3950-43dc-af84-8e987aab1346%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22fd04c721-3950-43dc-af84-8e987aab1346%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-28T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:ff70e643-9ed8-4b5a-a4a9-40b7776583ae
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260923T101500
+DTEND;TZID=Asia/Yekaterinburg:20260923T114500
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Гесс Ирина Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22ff70e643-9ed8-4b5a-a4a9-40b7776583ae%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22ff70e643-9ed8-4b5a-a4a9-40b7776583ae%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-23T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+BEGIN:VEVENT
+UID:ff834004-d9dd-4ace-9636-fa7bfe5bb985
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260906T171729
+DTSTART;TZID=Asia/Yekaterinburg:20260924T120000
+DTEND;TZID=Asia/Yekaterinburg:20260924T133000
+SUMMARY:Эффективные коммуникации (Смешанное\, УрФУ\, ОК) (ИРИТ-РТФ) / Критическое мышление / Эффективные коммуникации П\, ПА-07
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Смирнова Софья Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22ff834004-d9dd-4ace-9636-fa7bfe5bb985%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-24T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22ff834004-d9dd-4ace-9636-fa7bfe5bb985%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-09-24T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Эффективные коммуникации
+END:VEVENT
+END:VCALENDAR
