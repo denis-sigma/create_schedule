@@ -1,0 +1,1461 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Custis/Modeus//Schedule Calendar App//RU
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:010b871d-631f-4af6-8b36-9a1b0383279a
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261214T120000
+DTEND;TZID=Asia/Yekaterinburg:20261214T133000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Лекционное занятие 15 / Теория вероятностей и математическая статистика Л-02
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Чуксина Наталия Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22010b871d-631f-4af6-8b36-9a1b0383279a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22010b871d-631f-4af6-8b36-9a1b0383279a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T12:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:016e5f71-615d-4596-aad6-cd893ecb125a
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261208T160000
+DTEND;TZID=Asia/Yekaterinburg:20261208T173000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 13 / Анализ данных и искусственный интеллект ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22016e5f71-615d-4596-aad6-cd893ecb125a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-08T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22016e5f71-615d-4596-aad6-cd893ecb125a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-08T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:04f5c95e-3ad7-4a01-8242-6f36d6ed50c9
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261201T174000
+DTEND;TZID=Asia/Yekaterinburg:20261201T191000
+SUMMARY:Проектирование на C# (Контур) (ТОП-ИТ 09.03.04) / Лабораторное занятие 12 / Проектирование на C#  Л\, ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Камнева Ирина Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2204f5c95e-3ad7-4a01-8242-6f36d6ed50c9%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-01T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2204f5c95e-3ad7-4a01-8242-6f36d6ed50c9%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-01T17:40:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Проектирование на C# 
+END:VEVENT
+BEGIN:VEVENT
+UID:058c91c6-3571-4ad3-bf34-bf489e9d1928
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261209T120000
+DTEND;TZID=Asia/Yekaterinburg:20261209T133000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 14 / Теория вероятностей и математическая статистика П\, К\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Чуксина Наталия Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22058c91c6-3571-4ad3-bf34-bf489e9d1928%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-09T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22058c91c6-3571-4ad3-bf34-bf489e9d1928%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-09T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:05b15f7c-67c6-45ab-9c2c-e2a4aee6c720
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261207T141500
+DTEND;TZID=Asia/Yekaterinburg:20261207T154500
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 14 / Теория вероятностей и математическая статистика П\, К\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Чуксина Наталия Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2205b15f7c-67c6-45ab-9c2c-e2a4aee6c720%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2205b15f7c-67c6-45ab-9c2c-e2a4aee6c720%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:06eb19b8-69ad-4b4a-a6ab-0c61f5cd22ba
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261209T191500
+DTEND;TZID=Asia/Yekaterinburg:20261209T204500
+SUMMARY:Системная аналитика (МТС\, ТОП-ИТ 09.03.04) / Лабораторное занятие 13 / Системная аналитика ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2206eb19b8-69ad-4b4a-a6ab-0c61f5cd22ba%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-09T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2206eb19b8-69ad-4b4a-a6ab-0c61f5cd22ba%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-09T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Системная аналитика
+END:VEVENT
+BEGIN:VEVENT
+UID:08a3282d-00bd-4b12-8a6c-373e8d932526
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261217T160000
+DTEND;TZID=Asia/Yekaterinburg:20261217T173000
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Чистопашин Герман Михайлович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2208a3282d-00bd-4b12-8a6c-373e8d932526%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2208a3282d-00bd-4b12-8a6c-373e8d932526%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:08d0aa66-5f25-4bf2-a3e3-883f9f046884
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261203T174000
+DTEND;TZID=Asia/Yekaterinburg:20261203T191000
+SUMMARY:Мобильная разработка на Android. Часть 1 (Яндекс практикум) (ТОП-ИТ 09.03.04) / Лекционное занятие 6 / Мобильная разработка на Android. Часть 1 Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Гончаров Андрей Сергеевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2208d0aa66-5f25-4bf2-a3e3-883f9f046884%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2208d0aa66-5f25-4bf2-a3e3-883f9f046884%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T17:40:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Мобильная разработка на Android. Часть 1
+END:VEVENT
+BEGIN:VEVENT
+UID:08d4ffe5-1487-44ed-9200-78520c106b6e
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261216T120000
+DTEND;TZID=Asia/Yekaterinburg:20261216T133000
+SUMMARY:Разработка backend-сервисов на Go (Авито) (ТОП-ИТ 09.03.04) / Лабораторное занятие 14 / Разработка на Go ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Садова Алена Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2208d4ffe5-1487-44ed-9200-78520c106b6e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2208d4ffe5-1487-44ed-9200-78520c106b6e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Разработка на Go
+END:VEVENT
+BEGIN:VEVENT
+UID:08d8b4a9-1cfb-4817-b4c8-092f7c5b7da2
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261219T120000
+DTEND;TZID=Asia/Yekaterinburg:20261219T133000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 16 / Анализ данных и искусственный интеллект ЛБ\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2208d8b4a9-1cfb-4817-b4c8-092f7c5b7da2%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2208d8b4a9-1cfb-4817-b4c8-092f7c5b7da2%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:0a58716e-69ce-455a-90d1-962a26edf949
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261203T191500
+DTEND;TZID=Asia/Yekaterinburg:20261203T204500
+SUMMARY:Мобильная разработка на Android. Часть 1 (Яндекс практикум) (ТОП-ИТ 09.03.04) / Лабораторное занятие 6 / Мобильная разработка на Android. Часть 1 ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Козлов Никита Васильевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%220a58716e-69ce-455a-90d1-962a26edf949%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%220a58716e-69ce-455a-90d1-962a26edf949%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Мобильная разработка на Android. Часть 1
+END:VEVENT
+BEGIN:VEVENT
+UID:0a8470e9-2950-4dee-9833-228f3eb9f5a3
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261216T191500
+DTEND;TZID=Asia/Yekaterinburg:20261216T204500
+SUMMARY:Системная аналитика (МТС\, ТОП-ИТ 09.03.04) / Лабораторное занятие 14 / Системная аналитика ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%220a8470e9-2950-4dee-9833-228f3eb9f5a3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%220a8470e9-2950-4dee-9833-228f3eb9f5a3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Системная аналитика
+END:VEVENT
+BEGIN:VEVENT
+UID:0aba303e-01d5-4be0-adfb-a2b4598fcf38
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261202T120000
+DTEND;TZID=Asia/Yekaterinburg:20261202T133000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 13 / Теория вероятностей и математическая статистика П\, К\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Чуксина Наталия Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%220aba303e-01d5-4be0-adfb-a2b4598fcf38%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%220aba303e-01d5-4be0-adfb-a2b4598fcf38%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:0f69d90d-cadf-4159-83f2-35fa009dc957
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261217T160000
+DTEND;TZID=Asia/Yekaterinburg:20261217T173000
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%220f69d90d-cadf-4159-83f2-35fa009dc957%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%220f69d90d-cadf-4159-83f2-35fa009dc957%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:10289fc0-0618-4f01-b48c-d63705116bce
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261207T120000
+DTEND;TZID=Asia/Yekaterinburg:20261207T133000
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Кислицын Евгений Витальевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2210289fc0-0618-4f01-b48c-d63705116bce%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2210289fc0-0618-4f01-b48c-d63705116bce%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:11468a62-762d-47a5-bab5-ca3ba4259a43
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261201T174000
+DTEND;TZID=Asia/Yekaterinburg:20261201T191000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 12 / Анализ данных и искусственный интеллект ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2211468a62-762d-47a5-bab5-ca3ba4259a43%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-01T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2211468a62-762d-47a5-bab5-ca3ba4259a43%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-01T17:40:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:129bd8d9-f90e-4c09-bc29-103892d6fa1d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261210T191500
+DTEND;TZID=Asia/Yekaterinburg:20261210T204500
+SUMMARY:Современные технологии разработки мобильных приложений (ТОП-ИТ 09.03.04) / Лабораторное занятие 7 / Разработка мобильных приложений ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Гончаров Андрей Сергеевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22129bd8d9-f90e-4c09-bc29-103892d6fa1d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22129bd8d9-f90e-4c09-bc29-103892d6fa1d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Разработка мобильных приложений
+END:VEVENT
+BEGIN:VEVENT
+UID:14cd5e62-84e0-467e-b010-6b90f54d1598
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261130T160000
+DTEND;TZID=Asia/Yekaterinburg:20261130T173000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 13 / Теория вероятностей и математическая статистика П\, К\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2214cd5e62-84e0-467e-b010-6b90f54d1598%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2214cd5e62-84e0-467e-b010-6b90f54d1598%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T16:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:154e8523-90b5-42c1-9a1d-e5fa0e30dc4e
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261216T101500
+DTEND;TZID=Asia/Yekaterinburg:20261216T114500
+SUMMARY:Анализ данных в образовательной сфере (ТОП-ИТ) / Лекционное занятие 7 / Анализ данных в образовательной сфере Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Царегородцев Георгий Павлович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22154e8523-90b5-42c1-9a1d-e5fa0e30dc4e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22154e8523-90b5-42c1-9a1d-e5fa0e30dc4e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T10:15:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Анализ данных в образовательной сфере
+END:VEVENT
+BEGIN:VEVENT
+UID:19d3b834-b6fa-41c7-a865-284f505b561b
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261205T141500
+DTEND;TZID=Asia/Yekaterinburg:20261205T154500
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 11 / Анализ данных и искусственный интеллект ЛБ\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2219d3b834-b6fa-41c7-a865-284f505b561b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2219d3b834-b6fa-41c7-a865-284f505b561b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:1d13aae0-9d26-4442-bf90-e3d6ac844109
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261210T120000
+DTEND;TZID=Asia/Yekaterinburg:20261210T133000
+SUMMARY:Компьютерные сети на базе Huawei (ТОП-ИТ) / Лабораторная  / Компьютерные сети (повышенный уровень) ЛБ\, К\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие / Учебно-исследовательская лабораторная работа\n\nПреподаватель: Шадрин Денис Борисович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%221d13aae0-9d26-4442-bf90-e3d6ac844109%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%221d13aae0-9d26-4442-bf90-e3d6ac844109%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Компьютерные сети (повышенный уровень)
+END:VEVENT
+BEGIN:VEVENT
+UID:20fa190c-c0d6-4f2c-9c3a-0016360c46db
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261205T065000
+DTEND;TZID=Asia/Yekaterinburg:20261205T082000
+SUMMARY:Разработка серверных приложений (Т-Банк) (ТОП-ИТ 09.03.04) / Лабораторное занятие 12 / Разработка серверных приложений ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Садова Алена Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2220fa190c-c0d6-4f2c-9c3a-0016360c46db%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T06:50:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2220fa190c-c0d6-4f2c-9c3a-0016360c46db%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T06:50:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Разработка серверных приложений
+END:VEVENT
+BEGIN:VEVENT
+UID:24e95d38-18f9-4a69-a196-6d8e334cb305
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261212T120000
+DTEND;TZID=Asia/Yekaterinburg:20261212T133000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 14 / Анализ данных и искусственный интеллект ЛБ\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2224e95d38-18f9-4a69-a196-6d8e334cb305%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2224e95d38-18f9-4a69-a196-6d8e334cb305%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:28ac1df7-56f1-4752-a3bb-d3be297c5a3a
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261214T160000
+DTEND;TZID=Asia/Yekaterinburg:20261214T173000
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2228ac1df7-56f1-4752-a3bb-d3be297c5a3a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2228ac1df7-56f1-4752-a3bb-d3be297c5a3a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:2982ef50-8b18-43ec-9943-e8c5bb6c37ff
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261215T160000
+DTEND;TZID=Asia/Yekaterinburg:20261215T173000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 15 / Теория вероятностей и математическая статистика П\, К\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%222982ef50-8b18-43ec-9943-e8c5bb6c37ff%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-15T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%222982ef50-8b18-43ec-9943-e8c5bb6c37ff%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-15T16:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:2f5cb878-c4ae-446e-8bee-12e0fd7135cd
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261202T101500
+DTEND;TZID=Asia/Yekaterinburg:20261202T114500
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 13 / Теория вероятностей и математическая статистика П\, К\, ПА-07
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Чуксина Наталия Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%222f5cb878-c4ae-446e-8bee-12e0fd7135cd%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%222f5cb878-c4ae-446e-8bee-12e0fd7135cd%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:3064fadb-d54d-4041-8ed1-a077b20e1c2e
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261218T120000
+DTEND;TZID=Asia/Yekaterinburg:20261218T133000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Лекционное занятие 15 / Теория вероятностей и математическая статистика Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%223064fadb-d54d-4041-8ed1-a077b20e1c2e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-18T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%223064fadb-d54d-4041-8ed1-a077b20e1c2e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-18T12:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:310e8aac-cf4f-4c67-9e8b-d328f219e3f7
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261205T141500
+DTEND;TZID=Asia/Yekaterinburg:20261205T154500
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 11 / Анализ данных и искусственный интеллект ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Стародубцев Илья Сергеевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22310e8aac-cf4f-4c67-9e8b-d328f219e3f7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22310e8aac-cf4f-4c67-9e8b-d328f219e3f7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:3335cbb0-dc0e-4106-9c84-ae5be94c21e9
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261205T101500
+DTEND;TZID=Asia/Yekaterinburg:20261205T114500
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 11 / Анализ данных и искусственный интеллект ЛБ\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%223335cbb0-dc0e-4106-9c84-ae5be94c21e9%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%223335cbb0-dc0e-4106-9c84-ae5be94c21e9%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T10:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:3421c5b1-ee21-4dbe-92bc-19dd4c45f1ec
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261212T101500
+DTEND;TZID=Asia/Yekaterinburg:20261212T114500
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 13 / Анализ данных и искусственный интеллект ЛБ\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%223421c5b1-ee21-4dbe-92bc-19dd4c45f1ec%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%223421c5b1-ee21-4dbe-92bc-19dd4c45f1ec%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T10:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:36a0a88f-bf60-43b8-ba8f-c58ca1a47251
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261218T191500
+DTEND;TZID=Asia/Yekaterinburg:20261218T204500
+SUMMARY:Разработка на Java (МТС) (ТОП-ИТ 09.03.04) / Лабораторное занятие 14 / Разработка на Java ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Садова Алена Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2236a0a88f-bf60-43b8-ba8f-c58ca1a47251%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-18T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2236a0a88f-bf60-43b8-ba8f-c58ca1a47251%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-18T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Разработка на Java
+END:VEVENT
+BEGIN:VEVENT
+UID:37700280-683f-419c-b5a4-1abd4a8b4f66
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261209T120000
+DTEND;TZID=Asia/Yekaterinburg:20261209T133000
+SUMMARY:Разработка backend-сервисов на Go (Авито) (ТОП-ИТ 09.03.04) / Лабораторное занятие 13 / Разработка на Go ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Садова Алена Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2237700280-683f-419c-b5a4-1abd4a8b4f66%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-09T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2237700280-683f-419c-b5a4-1abd4a8b4f66%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-09T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Разработка на Go
+END:VEVENT
+BEGIN:VEVENT
+UID:39645634-56b8-48aa-a07d-bb616dbf77b1
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261203T160000
+DTEND;TZID=Asia/Yekaterinburg:20261203T173000
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Чистопашин Герман Михайлович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2239645634-56b8-48aa-a07d-bb616dbf77b1%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2239645634-56b8-48aa-a07d-bb616dbf77b1%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:397ed69c-13cb-426c-b0c4-53f62fb5836c
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261219T160000
+DTEND;TZID=Asia/Yekaterinburg:20261219T173000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 16 / Анализ данных и искусственный интеллект ЛБ\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22397ed69c-13cb-426c-b0c4-53f62fb5836c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22397ed69c-13cb-426c-b0c4-53f62fb5836c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:39a9c895-198e-4cd6-ad6a-ca0626b68ac7
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261210T120000
+DTEND;TZID=Asia/Yekaterinburg:20261210T133000
+SUMMARY:Компьютерные сети на базе Huawei (ТОП-ИТ) / Лабораторная  / Компьютерные сети (повышенный уровень) ЛБ\, К\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие / Учебно-исследовательская лабораторная работа\n\nПреподаватель: Шадрин Денис Борисович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2239a9c895-198e-4cd6-ad6a-ca0626b68ac7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2239a9c895-198e-4cd6-ad6a-ca0626b68ac7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Компьютерные сети (повышенный уровень)
+END:VEVENT
+BEGIN:VEVENT
+UID:3c630050-2690-4756-a906-9493b7572bb3
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261203T120000
+DTEND;TZID=Asia/Yekaterinburg:20261203T133000
+SUMMARY:Компьютерные сети на базе Huawei (ТОП-ИТ) / Лабораторная  / Компьютерные сети (повышенный уровень) ЛБ\, К\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие / Учебно-исследовательская лабораторная работа\n\nПреподаватель: Шадрин Денис Борисович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%223c630050-2690-4756-a906-9493b7572bb3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%223c630050-2690-4756-a906-9493b7572bb3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Компьютерные сети (повышенный уровень)
+END:VEVENT
+BEGIN:VEVENT
+UID:3f7848eb-a93b-4666-b1fc-fb8b276b3017
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261130T141500
+DTEND;TZID=Asia/Yekaterinburg:20261130T154500
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 13 / Теория вероятностей и математическая статистика П\, К\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%223f7848eb-a93b-4666-b1fc-fb8b276b3017%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%223f7848eb-a93b-4666-b1fc-fb8b276b3017%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:422a1e1c-1f27-4560-b95d-e01be8d75e4b
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261205T120000
+DTEND;TZID=Asia/Yekaterinburg:20261205T133000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 12 / Анализ данных и искусственный интеллект ЛБ\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22422a1e1c-1f27-4560-b95d-e01be8d75e4b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22422a1e1c-1f27-4560-b95d-e01be8d75e4b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:45e1129d-5509-4ebf-8cf2-02507718ad42
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261216T101500
+DTEND;TZID=Asia/Yekaterinburg:20261216T114500
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 15 / Теория вероятностей и математическая статистика П\, К\, ПА-07
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Чуксина Наталия Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2245e1129d-5509-4ebf-8cf2-02507718ad42%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2245e1129d-5509-4ebf-8cf2-02507718ad42%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:49afb592-bbfc-459b-9d73-57819db893e3
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261207T120000
+DTEND;TZID=Asia/Yekaterinburg:20261207T133000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Лекционное занятие 14 / Теория вероятностей и математическая статистика Л-02
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Чуксина Наталия Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2249afb592-bbfc-459b-9d73-57819db893e3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2249afb592-bbfc-459b-9d73-57819db893e3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T12:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:4db7a358-6422-4b2a-94c2-45968487ab9d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261203T160000
+DTEND;TZID=Asia/Yekaterinburg:20261203T173000
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%224db7a358-6422-4b2a-94c2-45968487ab9d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%224db7a358-6422-4b2a-94c2-45968487ab9d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:4e3c74e5-9c54-4f88-bf60-1879aee8829d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261130T120000
+DTEND;TZID=Asia/Yekaterinburg:20261130T133000
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Кислицын Евгений Витальевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%224e3c74e5-9c54-4f88-bf60-1879aee8829d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%224e3c74e5-9c54-4f88-bf60-1879aee8829d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:4fe5b83c-a878-42c7-8663-ce7da4244ca4
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261130T141500
+DTEND;TZID=Asia/Yekaterinburg:20261130T154500
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 13 / Теория вероятностей и математическая статистика П\, К\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Чуксина Наталия Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%224fe5b83c-a878-42c7-8663-ce7da4244ca4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%224fe5b83c-a878-42c7-8663-ce7da4244ca4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:5034c6f7-508f-4269-a4ac-987055fa3675
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261208T174000
+DTEND;TZID=Asia/Yekaterinburg:20261208T191000
+SUMMARY:Проектирование на C# (Контур) (ТОП-ИТ 09.03.04) / Лабораторное занятие 13 / Проектирование на C#  Л\, ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Камнева Ирина Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%225034c6f7-508f-4269-a4ac-987055fa3675%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-08T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%225034c6f7-508f-4269-a4ac-987055fa3675%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-08T17:40:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Проектирование на C# 
+END:VEVENT
+BEGIN:VEVENT
+UID:510929d9-ab1e-4124-873b-5d941f6c74ce
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261130T120000
+DTEND;TZID=Asia/Yekaterinburg:20261130T133000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Лекционное занятие 13 / Теория вероятностей и математическая статистика Л-02
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Чуксина Наталия Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22510929d9-ab1e-4124-873b-5d941f6c74ce%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22510929d9-ab1e-4124-873b-5d941f6c74ce%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T12:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:52c95d76-e5da-4802-9210-9b626921b1f1
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261219T065000
+DTEND;TZID=Asia/Yekaterinburg:20261219T082000
+SUMMARY:Разработка серверных приложений (Т-Банк) (ТОП-ИТ 09.03.04) / Лабораторное занятие 14 / Разработка серверных приложений ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Садова Алена Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2252c95d76-e5da-4802-9210-9b626921b1f1%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T06:50:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2252c95d76-e5da-4802-9210-9b626921b1f1%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T06:50:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Разработка серверных приложений
+END:VEVENT
+BEGIN:VEVENT
+UID:5511837d-c6d6-48a2-88ac-43ee6d96c2c8
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261210T160000
+DTEND;TZID=Asia/Yekaterinburg:20261210T173000
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Чистопашин Герман Михайлович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%225511837d-c6d6-48a2-88ac-43ee6d96c2c8%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%225511837d-c6d6-48a2-88ac-43ee6d96c2c8%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:5c3da0f2-e715-4b06-8362-bc9a695c133d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261212T065000
+DTEND;TZID=Asia/Yekaterinburg:20261212T082000
+SUMMARY:Разработка серверных приложений (Т-Банк) (ТОП-ИТ 09.03.04) / Лабораторное занятие 13 / Разработка серверных приложений ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Садова Алена Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%225c3da0f2-e715-4b06-8362-bc9a695c133d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T06:50:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%225c3da0f2-e715-4b06-8362-bc9a695c133d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T06:50:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Разработка серверных приложений
+END:VEVENT
+BEGIN:VEVENT
+UID:5f6698ce-ca97-45e9-ba16-d33364185dc4
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261210T141500
+DTEND;TZID=Asia/Yekaterinburg:20261210T154500
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Чистопашин Герман Михайлович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%225f6698ce-ca97-45e9-ba16-d33364185dc4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%225f6698ce-ca97-45e9-ba16-d33364185dc4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:5ffdf2f7-05e9-4504-b2f6-e7427fc2e067
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261207T141500
+DTEND;TZID=Asia/Yekaterinburg:20261207T154500
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 14 / Теория вероятностей и математическая статистика П\, К\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%225ffdf2f7-05e9-4504-b2f6-e7427fc2e067%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%225ffdf2f7-05e9-4504-b2f6-e7427fc2e067%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:62b7a599-2f5c-4063-8eff-38845e6f679d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261219T141500
+DTEND;TZID=Asia/Yekaterinburg:20261219T154500
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 15 / Анализ данных и искусственный интеллект ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Стародубцев Илья Сергеевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2262b7a599-2f5c-4063-8eff-38845e6f679d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2262b7a599-2f5c-4063-8eff-38845e6f679d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:645763db-074c-4781-bb60-c90dec1424ed
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261214T141500
+DTEND;TZID=Asia/Yekaterinburg:20261214T154500
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 15 / Теория вероятностей и математическая статистика П\, К\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Чуксина Наталия Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22645763db-074c-4781-bb60-c90dec1424ed%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22645763db-074c-4781-bb60-c90dec1424ed%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:68a5dd91-5eea-4e56-a603-4d09d7545f4c
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261207T141500
+DTEND;TZID=Asia/Yekaterinburg:20261207T154500
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Абакумова Анна Геннадьевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2268a5dd91-5eea-4e56-a603-4d09d7545f4c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2268a5dd91-5eea-4e56-a603-4d09d7545f4c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:69142c26-a57c-4597-a12f-3f7f4e02b87b
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261204T191500
+DTEND;TZID=Asia/Yekaterinburg:20261204T204500
+SUMMARY:Разработка на Java (МТС) (ТОП-ИТ 09.03.04) / Лабораторное занятие 12 / Разработка на Java ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Садова Алена Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2269142c26-a57c-4597-a12f-3f7f4e02b87b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-04T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2269142c26-a57c-4597-a12f-3f7f4e02b87b%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-04T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Разработка на Java
+END:VEVENT
+BEGIN:VEVENT
+UID:6a1fc639-26ea-4bf6-985d-f29faa0f646c
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261208T174000
+DTEND;TZID=Asia/Yekaterinburg:20261208T191000
+SUMMARY:Проектирование на C# (Контур) (ТОП-ИТ 09.03.04) / Лабораторное занятие 13 / Проектирование на C#  Л\, ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Камнева Ирина Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%226a1fc639-26ea-4bf6-985d-f29faa0f646c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-08T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%226a1fc639-26ea-4bf6-985d-f29faa0f646c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-08T17:40:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Проектирование на C# 
+END:VEVENT
+BEGIN:VEVENT
+UID:6a962f37-7ccb-4820-bee0-048df9f882c4
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261202T101500
+DTEND;TZID=Asia/Yekaterinburg:20261202T114500
+SUMMARY:Анализ данных в образовательной сфере (ТОП-ИТ) / Лекционное занятие 6 / Анализ данных в образовательной сфере Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Царегородцев Георгий Павлович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%226a962f37-7ccb-4820-bee0-048df9f882c4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%226a962f37-7ccb-4820-bee0-048df9f882c4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T10:15:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Анализ данных в образовательной сфере
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac9aa34-f3c4-452a-8952-6cfd0e438acc
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261212T160000
+DTEND;TZID=Asia/Yekaterinburg:20261212T173000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 14 / Анализ данных и искусственный интеллект ЛБ\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%226ac9aa34-f3c4-452a-8952-6cfd0e438acc%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%226ac9aa34-f3c4-452a-8952-6cfd0e438acc%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:6fc341e6-6f3b-43db-8480-a4861932cbc6
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261219T160000
+DTEND;TZID=Asia/Yekaterinburg:20261219T173000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 16 / Анализ данных и искусственный интеллект ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Стародубцев Илья Сергеевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%226fc341e6-6f3b-43db-8480-a4861932cbc6%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%226fc341e6-6f3b-43db-8480-a4861932cbc6%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:74cb356e-b692-401d-b5f5-c8e5e0849157
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261212T141500
+DTEND;TZID=Asia/Yekaterinburg:20261212T154500
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 13 / Анализ данных и искусственный интеллект ЛБ\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2274cb356e-b692-401d-b5f5-c8e5e0849157%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2274cb356e-b692-401d-b5f5-c8e5e0849157%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:78c7f620-80c7-41df-afdb-b0937cefc010
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261212T160000
+DTEND;TZID=Asia/Yekaterinburg:20261212T173000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 14 / Анализ данных и искусственный интеллект ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Стародубцев Илья Сергеевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%2278c7f620-80c7-41df-afdb-b0937cefc010%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%2278c7f620-80c7-41df-afdb-b0937cefc010%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:7d49b9de-c373-42ff-afe4-ef79dbf89b5c
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261217T191500
+DTEND;TZID=Asia/Yekaterinburg:20261217T204500
+SUMMARY:Мобильная разработка на Android. Часть 1 (Яндекс практикум) (ТОП-ИТ 09.03.04) / Лабораторное занятие 7 / Мобильная разработка на Android. Часть 1 ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Козлов Никита Васильевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%227d49b9de-c373-42ff-afe4-ef79dbf89b5c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%227d49b9de-c373-42ff-afe4-ef79dbf89b5c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Мобильная разработка на Android. Часть 1
+END:VEVENT
+BEGIN:VEVENT
+UID:7d9e657a-ee66-4986-ac3a-1ca4930f312d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261212T141500
+DTEND;TZID=Asia/Yekaterinburg:20261212T154500
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 13 / Анализ данных и искусственный интеллект ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Стародубцев Илья Сергеевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%227d9e657a-ee66-4986-ac3a-1ca4930f312d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%227d9e657a-ee66-4986-ac3a-1ca4930f312d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-12T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:7f853316-755a-40b3-baf1-536282781f06
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261217T141500
+DTEND;TZID=Asia/Yekaterinburg:20261217T154500
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Чистопашин Герман Михайлович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%227f853316-755a-40b3-baf1-536282781f06%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%227f853316-755a-40b3-baf1-536282781f06%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:8839402e-9d6a-4ad0-b465-d67ea2d4759e
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261211T191500
+DTEND;TZID=Asia/Yekaterinburg:20261211T204500
+SUMMARY:Разработка на Java (МТС) (ТОП-ИТ 09.03.04) / Лабораторное занятие 13 / Разработка на Java ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Садова Алена Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%228839402e-9d6a-4ad0-b465-d67ea2d4759e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-11T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%228839402e-9d6a-4ad0-b465-d67ea2d4759e%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-11T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Разработка на Java
+END:VEVENT
+BEGIN:VEVENT
+UID:8a5867e5-7059-4f64-b965-eab853a8445c
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261216T191500
+DTEND;TZID=Asia/Yekaterinburg:20261216T204500
+SUMMARY:Системная аналитика (МТС\, ТОП-ИТ 09.03.04) / Лабораторное занятие 14 / Системная аналитика ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%228a5867e5-7059-4f64-b965-eab853a8445c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%228a5867e5-7059-4f64-b965-eab853a8445c%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Системная аналитика
+END:VEVENT
+BEGIN:VEVENT
+UID:902d2903-9a7a-4702-ad06-34a1681a57ac
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261211T120000
+DTEND;TZID=Asia/Yekaterinburg:20261211T133000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Лекционное занятие 14 / Теория вероятностей и математическая статистика Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22902d2903-9a7a-4702-ad06-34a1681a57ac%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-11T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22902d2903-9a7a-4702-ad06-34a1681a57ac%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-11T12:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:9089b766-cc82-4ea8-8fa0-42f05e7f18ae
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261214T160000
+DTEND;TZID=Asia/Yekaterinburg:20261214T173000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 15 / Теория вероятностей и математическая статистика П\, К\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%229089b766-cc82-4ea8-8fa0-42f05e7f18ae%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%229089b766-cc82-4ea8-8fa0-42f05e7f18ae%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T16:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:9628b578-ce31-449f-ac88-e1c915acfe05
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261217T120000
+DTEND;TZID=Asia/Yekaterinburg:20261217T133000
+SUMMARY:Компьютерные сети на базе Huawei (ТОП-ИТ) / Лабораторная  / Компьютерные сети (повышенный уровень) ЛБ\, К\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие / Учебно-исследовательская лабораторная работа\n\nПреподаватель: Шадрин Денис Борисович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%229628b578-ce31-449f-ac88-e1c915acfe05%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%229628b578-ce31-449f-ac88-e1c915acfe05%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Компьютерные сети (повышенный уровень)
+END:VEVENT
+BEGIN:VEVENT
+UID:9aab8301-c51e-44a5-a6ea-6c113f56d331
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261217T191500
+DTEND;TZID=Asia/Yekaterinburg:20261217T204500
+SUMMARY:Мобильная разработка на Android. Часть 1 (Яндекс практикум) (ТОП-ИТ 09.03.04) / Лабораторное занятие 7 / Мобильная разработка на Android. Часть 1 ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Гончаров Андрей Сергеевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%229aab8301-c51e-44a5-a6ea-6c113f56d331%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%229aab8301-c51e-44a5-a6ea-6c113f56d331%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Мобильная разработка на Android. Часть 1
+END:VEVENT
+BEGIN:VEVENT
+UID:9e39171d-6c16-4e68-8d72-2ef6557ccfdd
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261207T065000
+DTEND;TZID=Asia/Yekaterinburg:20261207T082000
+SUMMARY:Проектирование на C# (Контур) (ТОП-ИТ 09.03.04) / Лекционное занятие 7 / Проектирование на C#  Л\, ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Камнева Ирина Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%229e39171d-6c16-4e68-8d72-2ef6557ccfdd%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T06:50:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%229e39171d-6c16-4e68-8d72-2ef6557ccfdd%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T06:50:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Проектирование на C# 
+END:VEVENT
+BEGIN:VEVENT
+UID:9f779e62-2dc5-4413-bdfd-0142a351e44f
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261209T141500
+DTEND;TZID=Asia/Yekaterinburg:20261209T154500
+SUMMARY:Анализ данных в образовательной сфере (ТОП-ИТ) / Лабораторное занятие 13 / Анализ данных в образовательной сфере ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Царегородцев Георгий Павлович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%229f779e62-2dc5-4413-bdfd-0142a351e44f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-09T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%229f779e62-2dc5-4413-bdfd-0142a351e44f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-09T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных в образовательной сфере
+END:VEVENT
+BEGIN:VEVENT
+UID:a1f5530b-988e-4918-85ac-52c2c086e5fa
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261217T174000
+DTEND;TZID=Asia/Yekaterinburg:20261217T191000
+SUMMARY:Мобильная разработка на Android. Часть 1 (Яндекс практикум) (ТОП-ИТ 09.03.04) / Лекционное занятие 7 / Мобильная разработка на Android. Часть 1 Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Гончаров Андрей Сергеевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22a1f5530b-988e-4918-85ac-52c2c086e5fa%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22a1f5530b-988e-4918-85ac-52c2c086e5fa%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T17:40:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Мобильная разработка на Android. Часть 1
+END:VEVENT
+BEGIN:VEVENT
+UID:a3cbd44f-bb46-49da-bd9e-147c38cde9ba
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261201T160000
+DTEND;TZID=Asia/Yekaterinburg:20261201T173000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 11 / Анализ данных и искусственный интеллект ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22a3cbd44f-bb46-49da-bd9e-147c38cde9ba%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-01T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22a3cbd44f-bb46-49da-bd9e-147c38cde9ba%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-01T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:a5065f07-36e3-49c8-9cfe-76672be415a1
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261130T160000
+DTEND;TZID=Asia/Yekaterinburg:20261130T173000
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22a5065f07-36e3-49c8-9cfe-76672be415a1%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22a5065f07-36e3-49c8-9cfe-76672be415a1%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:a66ee159-d1cc-4076-9a78-e91fb3d9623d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261215T174000
+DTEND;TZID=Asia/Yekaterinburg:20261215T191000
+SUMMARY:Проектирование на C# (Контур) (ТОП-ИТ 09.03.04) / Лабораторное занятие 14 / Проектирование на C#  Л\, ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Камнева Ирина Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22a66ee159-d1cc-4076-9a78-e91fb3d9623d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-15T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22a66ee159-d1cc-4076-9a78-e91fb3d9623d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-15T17:40:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Проектирование на C# 
+END:VEVENT
+BEGIN:VEVENT
+UID:a71e2e7b-c059-4257-b374-b2b65f027c8a
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261207T160000
+DTEND;TZID=Asia/Yekaterinburg:20261207T173000
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22a71e2e7b-c059-4257-b374-b2b65f027c8a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22a71e2e7b-c059-4257-b374-b2b65f027c8a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:a7578c08-0c4a-4656-a5be-b3b0d845fc35
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261219T141500
+DTEND;TZID=Asia/Yekaterinburg:20261219T154500
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 15 / Анализ данных и искусственный интеллект ЛБ\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22a7578c08-0c4a-4656-a5be-b3b0d845fc35%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22a7578c08-0c4a-4656-a5be-b3b0d845fc35%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:aa7ea41a-3c66-4068-8f9d-a7c672354603
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261204T141500
+DTEND;TZID=Asia/Yekaterinburg:20261204T154500
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 13 / Теория вероятностей и математическая статистика П\, К\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22aa7ea41a-3c66-4068-8f9d-a7c672354603%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-04T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22aa7ea41a-3c66-4068-8f9d-a7c672354603%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-04T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:ab15029d-79dd-40ea-bc66-56ead53d91bb
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261204T120000
+DTEND;TZID=Asia/Yekaterinburg:20261204T133000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Лекционное занятие 13 / Теория вероятностей и математическая статистика Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22ab15029d-79dd-40ea-bc66-56ead53d91bb%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-04T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22ab15029d-79dd-40ea-bc66-56ead53d91bb%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-04T12:00:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:b096c1f7-62a8-43c4-8fed-1bb3ea81131d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261219T101500
+DTEND;TZID=Asia/Yekaterinburg:20261219T114500
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 15 / Анализ данных и искусственный интеллект ЛБ\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22b096c1f7-62a8-43c4-8fed-1bb3ea81131d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22b096c1f7-62a8-43c4-8fed-1bb3ea81131d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-19T10:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:b3e1a3c0-599a-4cfa-a76a-ab56a6bffa5a
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261218T141500
+DTEND;TZID=Asia/Yekaterinburg:20261218T154500
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 15 / Теория вероятностей и математическая статистика П\, К\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22b3e1a3c0-599a-4cfa-a76a-ab56a6bffa5a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-18T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22b3e1a3c0-599a-4cfa-a76a-ab56a6bffa5a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-18T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:b93dd169-e5c5-4e5f-a5ea-d7c8dc9541be
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261217T120000
+DTEND;TZID=Asia/Yekaterinburg:20261217T133000
+SUMMARY:Компьютерные сети на базе Huawei (ТОП-ИТ) / Лабораторная  / Компьютерные сети (повышенный уровень) ЛБ\, К\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие / Учебно-исследовательская лабораторная работа\n\nПреподаватель: Шадрин Денис Борисович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22b93dd169-e5c5-4e5f-a5ea-d7c8dc9541be%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22b93dd169-e5c5-4e5f-a5ea-d7c8dc9541be%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-17T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Компьютерные сети (повышенный уровень)
+END:VEVENT
+BEGIN:VEVENT
+UID:bf254ddb-0ed4-488b-9528-9e23b5393977
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261130T141500
+DTEND;TZID=Asia/Yekaterinburg:20261130T154500
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Абакумова Анна Геннадьевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22bf254ddb-0ed4-488b-9528-9e23b5393977%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22bf254ddb-0ed4-488b-9528-9e23b5393977%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-11-30T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:bf938282-f56b-41de-804c-4e46949c0a5a
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261202T120000
+DTEND;TZID=Asia/Yekaterinburg:20261202T133000
+SUMMARY:Разработка backend-сервисов на Go (Авито) (ТОП-ИТ 09.03.04) / Лабораторное занятие 12 / Разработка на Go ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Садова Алена Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22bf938282-f56b-41de-804c-4e46949c0a5a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22bf938282-f56b-41de-804c-4e46949c0a5a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Разработка на Go
+END:VEVENT
+BEGIN:VEVENT
+UID:c06af543-3234-4205-ab9e-f16eb43654cd
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261203T191500
+DTEND;TZID=Asia/Yekaterinburg:20261203T204500
+SUMMARY:Мобильная разработка на Android. Часть 1 (Яндекс практикум) (ТОП-ИТ 09.03.04) / Лабораторное занятие 6 / Мобильная разработка на Android. Часть 1 ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Гончаров Андрей Сергеевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22c06af543-3234-4205-ab9e-f16eb43654cd%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22c06af543-3234-4205-ab9e-f16eb43654cd%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Мобильная разработка на Android. Часть 1
+END:VEVENT
+BEGIN:VEVENT
+UID:c1f0963b-52ca-4267-a7b3-d0ffc3f530e2
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261214T120000
+DTEND;TZID=Asia/Yekaterinburg:20261214T133000
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Кислицын Евгений Витальевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22c1f0963b-52ca-4267-a7b3-d0ffc3f530e2%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22c1f0963b-52ca-4267-a7b3-d0ffc3f530e2%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:c3382e05-f08a-4943-b875-5d7add1fcce0
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261211T141500
+DTEND;TZID=Asia/Yekaterinburg:20261211T154500
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 14 / Теория вероятностей и математическая статистика П\, К\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22c3382e05-f08a-4943-b875-5d7add1fcce0%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-11T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22c3382e05-f08a-4943-b875-5d7add1fcce0%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-11T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:c47f5489-898b-4a2c-931b-b3319a3cfec3
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261216T120000
+DTEND;TZID=Asia/Yekaterinburg:20261216T133000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 15 / Теория вероятностей и математическая статистика П\, К\, ПА-05
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Чуксина Наталия Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22c47f5489-898b-4a2c-931b-b3319a3cfec3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22c47f5489-898b-4a2c-931b-b3319a3cfec3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T12:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:cfadbbc3-6189-4cdc-a07d-3be73eaa6a93
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261205T160000
+DTEND;TZID=Asia/Yekaterinburg:20261205T173000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 12 / Анализ данных и искусственный интеллект ЛБ\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22cfadbbc3-6189-4cdc-a07d-3be73eaa6a93%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22cfadbbc3-6189-4cdc-a07d-3be73eaa6a93%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:d56bd251-52d8-49da-a180-ed631b9e9e43
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261208T174000
+DTEND;TZID=Asia/Yekaterinburg:20261208T191000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 14 / Анализ данных и искусственный интеллект ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22d56bd251-52d8-49da-a180-ed631b9e9e43%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-08T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22d56bd251-52d8-49da-a180-ed631b9e9e43%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-08T17:40:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:d781abc3-565a-480b-89c3-8847c5d71afd
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261203T120000
+DTEND;TZID=Asia/Yekaterinburg:20261203T133000
+SUMMARY:Компьютерные сети на базе Huawei (ТОП-ИТ) / Лабораторная  / Компьютерные сети (повышенный уровень) ЛБ\, К\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие / Учебно-исследовательская лабораторная работа\n\nПреподаватель: Шадрин Денис Борисович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22d781abc3-565a-480b-89c3-8847c5d71afd%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T12:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22d781abc3-565a-480b-89c3-8847c5d71afd%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T12:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Компьютерные сети (повышенный уровень)
+END:VEVENT
+BEGIN:VEVENT
+UID:d7cdafe6-5bcb-4ca8-914f-317b5d898bfd
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261210T174000
+DTEND;TZID=Asia/Yekaterinburg:20261210T191000
+SUMMARY:Современные технологии разработки мобильных приложений (ТОП-ИТ 09.03.04) / Лекционное занятие 7 / Разработка мобильных приложений Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Гончаров Андрей Сергеевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22d7cdafe6-5bcb-4ca8-914f-317b5d898bfd%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22d7cdafe6-5bcb-4ca8-914f-317b5d898bfd%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T17:40:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Разработка мобильных приложений
+END:VEVENT
+BEGIN:VEVENT
+UID:d7e6d4e6-53ea-452e-975d-ad9f48d4b14a
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261201T174000
+DTEND;TZID=Asia/Yekaterinburg:20261201T191000
+SUMMARY:Проектирование на C# (Контур) (ТОП-ИТ 09.03.04) / Лабораторное занятие 12 / Проектирование на C#  Л\, ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Камнева Ирина Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22d7e6d4e6-53ea-452e-975d-ad9f48d4b14a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-01T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22d7e6d4e6-53ea-452e-975d-ad9f48d4b14a%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-01T17:40:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Проектирование на C# 
+END:VEVENT
+BEGIN:VEVENT
+UID:d9398201-e5eb-452c-ad24-7254a8747fc3
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261207T160000
+DTEND;TZID=Asia/Yekaterinburg:20261207T173000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 14 / Теория вероятностей и математическая статистика П\, К\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22d9398201-e5eb-452c-ad24-7254a8747fc3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22d9398201-e5eb-452c-ad24-7254a8747fc3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T16:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:dc976501-86bc-4935-bc48-0f43fb5361e7
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261215T174000
+DTEND;TZID=Asia/Yekaterinburg:20261215T191000
+SUMMARY:Проектирование на C# (Контур) (ТОП-ИТ 09.03.04) / Лабораторное занятие 14 / Проектирование на C#  Л\, ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Камнева Ирина Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22dc976501-86bc-4935-bc48-0f43fb5361e7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-15T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22dc976501-86bc-4935-bc48-0f43fb5361e7%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-15T17:40:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Проектирование на C# 
+END:VEVENT
+BEGIN:VEVENT
+UID:dfe7293d-d5e4-4fe6-b6ec-3898e9d1ef41
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261202T141500
+DTEND;TZID=Asia/Yekaterinburg:20261202T154500
+SUMMARY:Анализ данных в образовательной сфере (ТОП-ИТ) / Лабораторное занятие 12 / Анализ данных в образовательной сфере ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Царегородцев Георгий Павлович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22dfe7293d-d5e4-4fe6-b6ec-3898e9d1ef41%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22dfe7293d-d5e4-4fe6-b6ec-3898e9d1ef41%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных в образовательной сфере
+END:VEVENT
+BEGIN:VEVENT
+UID:e1282c2a-f5b6-45df-9ecf-a31f953d04db
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261208T160000
+DTEND;TZID=Asia/Yekaterinburg:20261208T173000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 14 / Теория вероятностей и математическая статистика П\, К\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e1282c2a-f5b6-45df-9ecf-a31f953d04db%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-08T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e1282c2a-f5b6-45df-9ecf-a31f953d04db%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-08T16:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:e58f81c2-aff7-43e3-ba8d-df8166aff6da
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261207T065000
+DTEND;TZID=Asia/Yekaterinburg:20261207T082000
+SUMMARY:Проектирование на C# (Контур) (ТОП-ИТ 09.03.04) / Лекционное занятие 7 / Проектирование на C#  Л\, ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Камнева Ирина Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e58f81c2-aff7-43e3-ba8d-df8166aff6da%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T06:50:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e58f81c2-aff7-43e3-ba8d-df8166aff6da%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-07T06:50:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Проектирование на C# 
+END:VEVENT
+BEGIN:VEVENT
+UID:e5f28502-dfb1-43b0-83f1-03af86b46282
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261203T141500
+DTEND;TZID=Asia/Yekaterinburg:20261203T154500
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-04
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Чистопашин Герман Михайлович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e5f28502-dfb1-43b0-83f1-03af86b46282%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e5f28502-dfb1-43b0-83f1-03af86b46282%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-03T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:e77154ed-951d-4d2d-ae73-dc168774eb12
+SEQUENCE:1
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261209T101500
+DTEND;TZID=Asia/Yekaterinburg:20261209T114500
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 14 / Теория вероятностей и математическая статистика П\, К\, ПА-07
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Чуксина Наталия Владимировна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e77154ed-951d-4d2d-ae73-dc168774eb12%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-09T10:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e77154ed-951d-4d2d-ae73-dc168774eb12%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-09T10:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:e79a63e6-1879-4c63-b277-b47a3a487dc2
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261201T160000
+DTEND;TZID=Asia/Yekaterinburg:20261201T173000
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 13 / Теория вероятностей и математическая статистика П\, К\, ПА-03
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e79a63e6-1879-4c63-b277-b47a3a487dc2%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-01T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e79a63e6-1879-4c63-b277-b47a3a487dc2%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-01T16:00:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:e91f8125-ea32-420a-9218-c3c073ebf69d
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261215T160000
+DTEND;TZID=Asia/Yekaterinburg:20261215T173000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 15 / Анализ данных и искусственный интеллект ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e91f8125-ea32-420a-9218-c3c073ebf69d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-15T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e91f8125-ea32-420a-9218-c3c073ebf69d%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-15T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:e9914319-829e-4175-ac5c-a371b914f4a4
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261202T191500
+DTEND;TZID=Asia/Yekaterinburg:20261202T204500
+SUMMARY:Системная аналитика (МТС\, ТОП-ИТ 09.03.04) / Лабораторное занятие 12 / Системная аналитика ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e9914319-829e-4175-ac5c-a371b914f4a4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e9914319-829e-4175-ac5c-a371b914f4a4%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Системная аналитика
+END:VEVENT
+BEGIN:VEVENT
+UID:e9c3e061-aee7-4d61-9171-e5cd05f46e34
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261214T141500
+DTEND;TZID=Asia/Yekaterinburg:20261214T154500
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Абакумова Анна Геннадьевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22e9c3e061-aee7-4d61-9171-e5cd05f46e34%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22e9c3e061-aee7-4d61-9171-e5cd05f46e34%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:ec341249-7ceb-4b33-aefb-a8f7f49a4b7f
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261210T160000
+DTEND;TZID=Asia/Yekaterinburg:20261210T173000
+SUMMARY:Алгоритмы и анализ сложности (ТОП-ИТ\, ИТиСУ) / Лабораторное занятие / Алгоритмы и анализ сложности ЛБ\, К\, ПА-06
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22ec341249-7ceb-4b33-aefb-a8f7f49a4b7f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22ec341249-7ceb-4b33-aefb-a8f7f49a4b7f%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-10T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Алгоритмы и анализ сложности
+END:VEVENT
+BEGIN:VEVENT
+UID:ecf811e5-5919-4574-9554-5a8139fb3fe0
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261216T141500
+DTEND;TZID=Asia/Yekaterinburg:20261216T154500
+SUMMARY:Анализ данных в образовательной сфере (ТОП-ИТ) / Лабораторное занятие 14 / Анализ данных в образовательной сфере ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Царегородцев Георгий Павлович\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22ecf811e5-5919-4574-9554-5a8139fb3fe0%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22ecf811e5-5919-4574-9554-5a8139fb3fe0%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-16T14:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных в образовательной сфере
+END:VEVENT
+BEGIN:VEVENT
+UID:ed21663e-9ad6-4150-acd1-30f90c783c69
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261205T160000
+DTEND;TZID=Asia/Yekaterinburg:20261205T173000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 12 / Анализ данных и искусственный интеллект ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: Стародубцев Илья Сергеевич\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22ed21663e-9ad6-4150-acd1-30f90c783c69%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T16:00:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22ed21663e-9ad6-4150-acd1-30f90c783c69%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-05T16:00:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:f954a3ea-5221-4387-8887-67deb762c734
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261215T174000
+DTEND;TZID=Asia/Yekaterinburg:20261215T191000
+SUMMARY:Анализ данных и искусственный интеллект (ТОП-ИТ) / Лабораторное занятие 16 / Анализ данных и искусственный интеллект ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПреподаватель: support _ППС_ИРИТ-РТФ\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22f954a3ea-5221-4387-8887-67deb762c734%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-15T17:40:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22f954a3ea-5221-4387-8887-67deb762c734%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-15T17:40:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Анализ данных и искусственный интеллект
+END:VEVENT
+BEGIN:VEVENT
+UID:facd78aa-cc5b-45f2-a3dd-a3a93960e986
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261202T191500
+DTEND;TZID=Asia/Yekaterinburg:20261202T204500
+SUMMARY:Системная аналитика (МТС\, ТОП-ИТ 09.03.04) / Лабораторное занятие 12 / Системная аналитика ЛБ\, ПА-02
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22facd78aa-cc5b-45f2-a3dd-a3a93960e986%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22facd78aa-cc5b-45f2-a3dd-a3a93960e986%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-02T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Системная аналитика
+END:VEVENT
+BEGIN:VEVENT
+UID:fb7b00c2-116a-48b9-96af-8fd3288a9233
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261214T141500
+DTEND;TZID=Asia/Yekaterinburg:20261214T154500
+SUMMARY:Теория вероятностей и математическая статистика (ТОП-ИТ) / Практическое занятие 15 / Теория вероятностей и математическая статистика П\, К\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Практическое занятие\n\nПреподаватель: Поторочина Ксения Сергеевна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22fb7b00c2-116a-48b9-96af-8fd3288a9233%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T14:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22fb7b00c2-116a-48b9-96af-8fd3288a9233%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-14T14:15:00.000Z%22%7D\n
+CATEGORIES:Практическое занятие
+CATEGORIES:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:fc992d51-fea7-4a04-bf59-a0ea202764c3
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261209T191500
+DTEND;TZID=Asia/Yekaterinburg:20261209T204500
+SUMMARY:Системная аналитика (МТС\, ТОП-ИТ 09.03.04) / Лабораторное занятие 13 / Системная аналитика ЛБ\, ПА-01
+LOCATION:Не определено
+DESCRIPTION:Лабораторное занятие\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22fc992d51-fea7-4a04-bf59-a0ea202764c3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-09T19:15:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22fc992d51-fea7-4a04-bf59-a0ea202764c3%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-09T19:15:00.000Z%22%7D\n
+CATEGORIES:Лабораторное занятие
+CATEGORIES:Системная аналитика
+END:VEVENT
+BEGIN:VEVENT
+UID:ff70039d-873d-4253-a258-f7e22ef6bf57
+SEQUENCE:0
+ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
+DTSTAMP;TZID=Asia/Yekaterinburg:20260905T174327
+DTSTART;TZID=Asia/Yekaterinburg:20261211T065000
+DTEND;TZID=Asia/Yekaterinburg:20261211T082000
+SUMMARY:Разработка серверных приложений (Т-Банк) (ТОП-ИТ 09.03.04) / Лекционное занятие 7 / Разработка серверных приложений Л-01
+LOCATION:Не определено
+DESCRIPTION:Лекционное занятие\n\nПреподаватель: Садова Алена Александровна\n\nПосмотреть в Моем расписании: https://urfu.modeus.org/schedule-calendar/my?selectedEvent=%7B%22eventId%22:%22ff70039d-873d-4253-a258-f7e22ef6bf57%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-11T06:50:00.000Z%22%7D\nПосмотреть в мобильной версии: https://urfu.modeus.org/schedule-calendar/mobile?selectedEvent=%7B%22eventId%22:%22ff70039d-873d-4253-a258-f7e22ef6bf57%22%7D&calendar=%7B%22view%22:%22agendaWeek%22\,%22date%22:%222026-12-11T06:50:00.000Z%22%7D\n
+CATEGORIES:Лекционное занятие
+CATEGORIES:Разработка серверных приложений
+END:VEVENT
+END:VCALENDAR
